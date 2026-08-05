@@ -21,20 +21,20 @@
         <img src="assets/logo.png" width="40" height="40" alt="AfriPay">
         AfriPay
       </a>
-      <button class="menu-toggle" type="button" aria-label="Menu" id="menuToggle">Menu</button>
+      <button class="menu-toggle" type="button" aria-label="Menu" id="menuToggle" data-i18n-aria="menu" data-i18n="menu">Menu</button>
       <ul class="nav-links" id="navLinks">
-        <li><a href="#como-funciona">Como funciona</a></li>
-        <li><a href="#funcionalidades">Funcionalidades</a></li>
-        <li><a href="#corredores">Corredores</a></li>
-        <li><a href="#agentes">Agentes</a></li>
-        <li><a href="#seguranca">Segurança</a></li>
-        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#como-funciona" data-i18n="navHow">Como funciona</a></li>
+        <li><a href="#funcionalidades" data-i18n="navFeatures">Funcionalidades</a></li>
+        <li><a href="#corredores" data-i18n="navCorridors">Corredores</a></li>
+        <li><a href="#agentes" data-i18n="navAgents">Agentes</a></li>
+        <li><a href="#seguranca" data-i18n="navSecurity">Segurança</a></li>
+        <li><a href="#faq" data-i18n="navFaq">FAQ</a></li>
       </ul>
       <div class="nav-cta">
-        <a href="app/" class="btn btn-secondary">App web</a>
+        <a href="app/" class="btn btn-secondary" data-i18n="navAppWeb">App web</a>
         <a href="https://swjaxhrxznnjcqyezgbx.supabase.co/storage/v1/object/public/app-releases/afripay.apk" class="btn btn-primary btn-download" id="navDownload" download="AfriPay-teste.apk">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0l4-4m-4 4l-4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2"/></svg>
-          Descarregar APK
+          <span data-i18n="navDownload">Descarregar APK</span>
         </a>
       </div>
     </div>
@@ -44,55 +44,53 @@
     <section class="hero">
       <div class="container hero-grid">
         <div>
-          <span class="badge">Fintech • Angola &amp; República Democrática do Congo</span>
-          <h1>Pagamentos transfronteiriços <span class="gradient-text">sem barreiras.</span></h1>
-          <p class="hero-lead">
+          <span class="badge" data-i18n="badge">Fintech • Angola &amp; República Democrática do Congo</span>
+          <h1><span data-i18n="heroTitle">Pagamentos transfronteiriços </span><span class="gradient-text" data-i18n="heroTitleAccent">sem barreiras.</span></h1>
+          <p class="hero-lead" data-i18n="heroLead">
             A AfriPay liga carteiras móveis e contas digitais entre Angola e a RDC. Liquidação estável em USD, verificação de identidade integrada e uma rede de agentes para depositar ou levantar dinheiro perto de si.
           </p>
           <div class="hero-actions">
             <a href="https://swjaxhrxznnjcqyezgbx.supabase.co/storage/v1/object/public/app-releases/afripay.apk" class="btn btn-primary btn-lg btn-download" id="heroDownload" download="AfriPay-teste.apk">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="22" height="22" aria-hidden="true"><path d="M12 3v12m0 0l4-4m-4 4l-4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2"/></svg>
-              Descarregar APK
+              <span data-i18n="heroApk">Descarregar APK</span>
             </a>
-            <a href="https://itaca123.github.io/afripay-web/app/" class="btn btn-secondary btn-lg">iOS — link permanente</a>
-            <a href="app/" class="btn btn-secondary btn-lg">App web</a>
+            <a href="https://itaca123.github.io/afripay-web/app/" class="btn btn-secondary btn-lg" data-i18n="heroIos">iOS — link permanente</a>
+            <a href="app/" class="btn btn-secondary btn-lg" data-i18n="heroWeb">App web</a>
           </div>
           <div class="download-copy-box" id="apkCopyBox">
-            <label for="apkLinkInput">Android — link APK (copiar)</label>
+            <label for="apkLinkInput" data-i18n="labelApk">Android — link APK (copiar)</label>
             <div class="download-copy-row">
               <input id="apkLinkInput" type="text" readonly value="https://swjaxhrxznnjcqyezgbx.supabase.co/storage/v1/object/public/app-releases/afripay.apk" />
-              <button type="button" class="btn btn-secondary" id="copyApkLink">Copiar APK</button>
+              <button type="button" class="btn btn-secondary" id="copyApkLink" data-i18n="copyApk">Copiar APK</button>
             </div>
-            <label for="iosLinkInput" style="margin-top:0.75rem">iOS — app web (copiar)</label>
+            <label for="iosLinkInput" style="margin-top:0.75rem" data-i18n="labelIos">iOS — app web (copiar)</label>
             <div class="download-copy-row">
               <input id="iosLinkInput" type="text" readonly value="https://itaca123.github.io/afripay-web/app/" />
-              <button type="button" class="btn btn-secondary" id="copyIosLink">Copiar iOS</button>
+              <button type="button" class="btn btn-secondary" id="copyIosLink" data-i18n="copyIos">Copiar iOS</button>
             </div>
-            <p class="hero-note" style="margin-top:0.6rem">
-              Versão de teste <strong>1.0.5+6</strong> •
-              Android: APK no Storage. iOS: link permanente (redirecciona quando TestFlight estiver activo).
-              Não usar afripay.com — domínio de terceiros.
+            <p class="hero-note" style="margin-top:0.6rem" data-i18n="heroNote">
+              Versão de teste 1.0.5+6 • Android: APK no Storage. iOS: link permanente (redirecciona quando TestFlight estiver activo). Não usar afripay.com — domínio de terceiros.
             </p>
           </div>
         </div>
         <div class="hero-card">
-          <h3>Porquê a AfriPay?</h3>
+          <h3 data-i18n="whyTitle">Porquê a AfriPay?</h3>
           <div class="stat-row">
             <div class="stat">
               <strong>USD</strong>
-              <span>Liquidação estável entre corredores</span>
+              <span data-i18n="whyUsd">Liquidação estável entre corredores</span>
             </div>
             <div class="stat">
               <strong>KYC</strong>
-              <span>Identidade verificada antes de operar</span>
+              <span data-i18n="whyKyc">Identidade verificada antes de operar</span>
             </div>
             <div class="stat">
               <strong>QR</strong>
-              <span>Pagamentos com screening anti-fraude</span>
+              <span data-i18n="whyQr">Pagamentos com screening anti-fraude</span>
             </div>
             <div class="stat">
               <strong>Agentes</strong>
-              <span>Cash-in e cash-out por geolocalização</span>
+              <span data-i18n="whyAgents">Cash-in e cash-out por geolocalização</span>
             </div>
           </div>
         </div>
@@ -102,25 +100,25 @@
     <section id="como-funciona">
       <div class="container">
         <div class="section-head">
-          <span class="section-label">Simples</span>
-          <h2>Como funciona</h2>
-          <p>Três passos para enviar ou receber dinheiro com confiança, do telemóvel ou num ponto de agente.</p>
+          <span class="section-label" data-i18n="howLabel">Simples</span>
+          <h2 data-i18n="howTitle">Como funciona</h2>
+          <p data-i18n="howLead">Três passos para enviar ou receber dinheiro com confiança, do telemóvel ou num ponto de agente.</p>
         </div>
         <div class="steps">
           <article class="step">
             <div class="step-num">1</div>
-            <h3>Crie a sua conta</h3>
-            <p>Registe-se, escolha o seu mercado (Angola ou RDC) e complete a verificação de identidade com documento oficial.</p>
+            <h3 data-i18n="how1Title">Crie a sua conta</h3>
+            <p data-i18n="how1Body">Registe-se, escolha o seu mercado (Angola ou RDC) e complete a verificação de identidade com documento oficial.</p>
           </article>
           <article class="step">
             <div class="step-num">2</div>
-            <h3>Carregue ou envie</h3>
-            <p>Deposite na carteira via parceiros de pagamento ou transfira para outro utilizador AfriPay no outro país.</p>
+            <h3 data-i18n="how2Title">Carregue ou envie</h3>
+            <p data-i18n="how2Body">Deposite na carteira via parceiros de pagamento ou transfira para outro utilizador AfriPay no outro país.</p>
           </article>
           <article class="step">
             <div class="step-num">3</div>
-            <h3>Levante perto de si</h3>
-            <p>Encontre agentes na mapa, pague com QR AfriPay ou EMIS, e acompanhe tudo em tempo real na app.</p>
+            <h3 data-i18n="how3Title">Levante perto de si</h3>
+            <p data-i18n="how3Body">Encontre agentes no mapa, pague com QR AfriPay ou EMIS, e acompanhe tudo em tempo real na app.</p>
           </article>
         </div>
       </div>
@@ -129,40 +127,40 @@
     <section id="funcionalidades">
       <div class="container">
         <div class="section-head">
-          <span class="section-label">Plataforma</span>
-          <h2>Tudo o que precisa num só lugar</h2>
-          <p>Desenhada para utilizadores finais, agentes bancários e conformidade regulatória regional.</p>
+          <span class="section-label" data-i18n="featLabel">Plataforma</span>
+          <h2 data-i18n="featTitle">Tudo o que precisa num só lugar</h2>
+          <p data-i18n="featLead">Desenhada para utilizadores finais, agentes bancários e conformidade regulatória regional.</p>
         </div>
         <div class="features">
           <article class="feature">
             <div class="feature-icon">💱</div>
-            <h3>Corredor Angola ↔ RDC</h3>
-            <p>Transferências locais e transfronteiriças com conversão via USD para reduzir risco cambial e acelerar a liquidação.</p>
+            <h3 data-i18n="feat1Title">Corredor Angola ↔ RDC</h3>
+            <p data-i18n="feat1Body">Transferências locais e transfronteiriças com conversão via USD para reduzir risco cambial e acelerar a liquidação.</p>
           </article>
           <article class="feature">
             <div class="feature-icon">🪪</div>
-            <h3>KYC com Didit</h3>
-            <p>Verificação automática de documentos. O estado da conta actualiza-se na app assim que a análise é concluída.</p>
+            <h3 data-i18n="feat2Title">KYC com Didit</h3>
+            <p data-i18n="feat2Body">Verificação automática de documentos. O estado da conta actualiza-se na app assim que a análise é concluída.</p>
           </article>
           <article class="feature">
             <div class="feature-icon">📍</div>
-            <h3>Rede de agentes</h3>
-            <p>Mapa e lista de agentes próximos com stock físico, para cash-in e cash-out onde não há banco à porta.</p>
+            <h3 data-i18n="feat3Title">Rede de agentes</h3>
+            <p data-i18n="feat3Body">Mapa e lista de agentes próximos com stock físico, para cash-in e cash-out onde não há banco à porta.</p>
           </article>
           <article class="feature">
             <div class="feature-icon">📲</div>
-            <h3>Pagamentos QR</h3>
-            <p>Pague com QR AfriPay ou EMIS. Cada pagamento passa por screening de parceiro e monitorização anti-fraude.</p>
+            <h3 data-i18n="feat4Title">Pagamentos QR</h3>
+            <p data-i18n="feat4Body">Pague com QR AfriPay ou EMIS. Cada pagamento passa por screening de parceiro e monitorização anti-fraude.</p>
           </article>
           <article class="feature">
             <div class="feature-icon">🔐</div>
-            <h3>PIN da carteira</h3>
-            <p>Operações sensíveis protegidas por PIN definido pelo utilizador, com sessão segura na app.</p>
+            <h3 data-i18n="feat5Title">PIN da carteira</h3>
+            <p data-i18n="feat5Body">Operações sensíveis protegidas por PIN definido pelo utilizador, com sessão segura na app.</p>
           </article>
           <article class="feature">
             <div class="feature-icon">⚡</div>
-            <h3>Tempo real</h3>
-            <p>Saldos, perfil e estado KYC sincronizados via Supabase Realtime — sem precisar de actualizar manualmente.</p>
+            <h3 data-i18n="feat6Title">Tempo real</h3>
+            <p data-i18n="feat6Body">Saldos, perfil e estado KYC sincronizados via Supabase Realtime — sem precisar de actualizar manualmente.</p>
           </article>
         </div>
       </div>
@@ -171,29 +169,29 @@
     <section id="corredores">
       <div class="container">
         <div class="section-head">
-          <span class="section-label">Mercados</span>
-          <h2>Dois países, uma só plataforma</h2>
-          <p>Integração com operadoras e parceiros de pagamento líderes em cada mercado.</p>
+          <span class="section-label" data-i18n="mktLabel">Mercados</span>
+          <h2 data-i18n="mktTitle">Dois países, uma só plataforma</h2>
+          <p data-i18n="mktLead">Integração com operadoras e parceiros de pagamento líderes em cada mercado.</p>
         </div>
         <div class="corridors">
           <article class="corridor">
             <div class="flag">🇦🇴</div>
-            <h3>Angola</h3>
-            <p>Conta em Kwanza (AOA) com liquidação e tesouraria alinhadas ao ecossistema local.</p>
+            <h3 data-i18n="countryAo">Angola</h3>
+            <p data-i18n="aoBody">Conta em Kwanza (AOA) com liquidação e tesouraria alinhadas ao ecossistema local.</p>
             <ul>
-              <li>Unitel Money e parceiros EMIS</li>
-              <li>Depósitos e levantamentos via agentes</li>
-              <li>Transferências locais e para a RDC</li>
+              <li data-i18n="aoLi1">Unitel Money e parceiros EMIS</li>
+              <li data-i18n="aoLi2">Depósitos e levantamentos via agentes</li>
+              <li data-i18n="aoLi3">Transferências locais e para a RDC</li>
             </ul>
           </article>
           <article class="corridor rdc">
             <div class="flag">🇨🇩</div>
-            <h3>República Democrática do Congo</h3>
-            <p>Conta em USD no corredor congolês, adequada ao uso regional de dólar digital.</p>
+            <h3 data-i18n="cdTitle">República Democrática do Congo</h3>
+            <p data-i18n="cdBody">Conta em USD no corredor congolês, adequada ao uso regional de dólar digital.</p>
             <ul>
-              <li>M-Pesa e carteiras parceiras</li>
-              <li>QR e pagamentos interoperáveis</li>
-              <li>Receba e envie a partir de Angola</li>
+              <li data-i18n="cdLi1">M-Pesa e carteiras parceiras</li>
+              <li data-i18n="cdLi2">QR e pagamentos interoperáveis</li>
+              <li data-i18n="cdLi3">Receba e envie a partir de Angola</li>
             </ul>
           </article>
         </div>
@@ -203,21 +201,21 @@
     <section id="agentes" class="agents-band">
       <div class="container agents-inner">
         <div>
-          <span class="section-label">Para negócios</span>
-          <h2>Seja um agente AfriPay</h2>
-          <p>Monetize o fluxo de cash-in e cash-out na sua zona. A app mostra a sua localização a clientes próximos e gere o stock físico disponível.</p>
+          <span class="section-label" data-i18n="bizLabel">Para negócios</span>
+          <h2 data-i18n="bizTitle">Seja um agente AfriPay</h2>
+          <p data-i18n="bizLead">Monetize o fluxo de cash-in e cash-out na sua zona. A app mostra a sua localização a clientes próximos e gere o stock físico disponível.</p>
           <ul>
-            <li>Painel dedicado para agentes bancários</li>
-            <li>Transacções e saldo de tesouraria visíveis</li>
-            <li>Mais clientes através da geolocalização</li>
+            <li data-i18n="bizLi1">Painel dedicado para agentes bancários</li>
+            <li data-i18n="bizLi2">Transacções e saldo de tesouraria visíveis</li>
+            <li data-i18n="bizLi3">Mais clientes através da geolocalização</li>
           </ul>
           <p style="margin-top:20px">
-            <a href="https://swjaxhrxznnjcqyezgbx.supabase.co/storage/v1/object/public/app-releases/afripay.apk" class="btn btn-primary">Instalar app e registar como agente</a>
+            <a href="https://swjaxhrxznnjcqyezgbx.supabase.co/storage/v1/object/public/app-releases/afripay.apk" class="btn btn-primary" data-i18n="bizCta">Instalar app e registar como agente</a>
           </p>
         </div>
         <div class="hero-card">
-          <h3>Operadoras suportadas (em expansão)</h3>
-          <p style="color:var(--muted); font-size:0.95rem; margin-top:8px">
+          <h3 data-i18n="opsTitle">Operadoras suportadas (em expansão)</h3>
+          <p style="color:var(--muted); font-size:0.95rem; margin-top:8px" data-i18n="opsBody">
             Unitel Money, M-Pesa, Multicaixa Express, Orange Money e parceiros EMIS — com arquitectura pronta para novos rails de pagamento.
           </p>
         </div>
@@ -227,37 +225,37 @@
     <section id="seguranca">
       <div class="container">
         <div class="section-head">
-          <span class="section-label">Confiança</span>
-          <h2>Segurança e conformidade</h2>
-          <p>Construído com práticas de fintech moderna: identidade verificada, dados isolados e webhooks assinados.</p>
+          <span class="section-label" data-i18n="secLabel">Confiança</span>
+          <h2 data-i18n="secTitle">Segurança e conformidade</h2>
+          <p data-i18n="secLead">Construído com práticas de fintech moderna: identidade verificada, dados isolados e webhooks assinados.</p>
         </div>
         <div class="security-grid">
           <div class="security-item">
             <span aria-hidden="true">🛡️</span>
             <div>
-              <strong>Row Level Security (RLS)</strong>
-              <p>Cada utilizador acede apenas aos seus dados no Supabase. Saldos e movimentos não são visíveis entre contas.</p>
+              <strong data-i18n="sec1Title">Row Level Security (RLS)</strong>
+              <p data-i18n="sec1Body">Cada utilizador acede apenas aos seus dados no Supabase. Saldos e movimentos não são visíveis entre contas.</p>
             </div>
           </div>
           <div class="security-item">
             <span aria-hidden="true">✅</span>
             <div>
-              <strong>Verificação Didit</strong>
-              <p>Documentos analisados por parceiro certificado; decisão final via webhook seguro para o perfil.</p>
+              <strong data-i18n="sec2Title">Verificação Didit</strong>
+              <p data-i18n="sec2Body">Documentos analisados por parceiro certificado; decisão final via webhook seguro para o perfil.</p>
             </div>
           </div>
           <div class="security-item">
             <span aria-hidden="true">🔍</span>
             <div>
-              <strong>Screening de pagamentos QR</strong>
-              <p>Validação de parceiro EMIS e monitorização Didit antes de debitar a carteira em pagamentos QR.</p>
+              <strong data-i18n="sec3Title">Screening de pagamentos QR</strong>
+              <p data-i18n="sec3Body">Validação de parceiro EMIS e monitorização Didit antes de debitar a carteira em pagamentos QR.</p>
             </div>
           </div>
           <div class="security-item">
             <span aria-hidden="true">🔒</span>
             <div>
-              <strong>Infraestrutura em nuvem</strong>
-              <p>Edge Functions, base de dados gerida e segredos de API guardados fora da app móvel.</p>
+              <strong data-i18n="sec4Title">Infraestrutura em nuvem</strong>
+              <p data-i18n="sec4Body">Edge Functions, base de dados gerida e segredos de API guardados fora da app móvel.</p>
             </div>
           </div>
         </div>
@@ -267,29 +265,29 @@
     <section id="faq">
       <div class="container">
         <div class="section-head">
-          <span class="section-label">Ajuda</span>
-          <h2>Perguntas frequentes</h2>
+          <span class="section-label" data-i18n="faqLabel">Ajuda</span>
+          <h2 data-i18n="faqTitle">Perguntas frequentes</h2>
         </div>
         <div class="faq-list">
           <details class="faq-item">
-            <summary>A app está disponível na Play Store?</summary>
-            <p>Nesta fase disponibilizamos o <strong>APK Android para descarregar</strong> (não precisa de loja). Use «Descarregar APK» ou copie o link directo. A Play Store será anunciada mais tarde.</p>
+            <summary data-i18n="faq1Q">A app está disponível na Play Store?</summary>
+            <p data-i18n="faq1A">Nesta fase disponibilizamos o APK Android para descarregar (não precisa de loja). Use «Descarregar APK» ou copie o link directo. A Play Store será anunciada mais tarde.</p>
           </details>
           <details class="faq-item">
-            <summary>Preciso de internet para usar?</summary>
-            <p>Sim. A AfriPay é uma carteira digital online. Para encontrar agentes e sincronizar saldos é necessária ligação à Internet.</p>
+            <summary data-i18n="faq2Q">Preciso de internet para usar?</summary>
+            <p data-i18n="faq2A">Sim. A AfriPay é uma carteira digital online. Para encontrar agentes e sincronizar saldos é necessária ligação à Internet.</p>
           </details>
           <details class="faq-item">
-            <summary>Quanto tempo demora a verificação KYC?</summary>
-            <p>Após enviar o documento, a análise pode ser automática (Didit) ou manual no portal admin. Recebe a confirmação na app.</p>
+            <summary data-i18n="faq3Q">Quanto tempo demora a verificação KYC?</summary>
+            <p data-i18n="faq3A">Após enviar o documento, a análise pode ser automática (Didit) ou manual no portal admin. Recebe a confirmação na app.</p>
           </details>
           <details class="faq-item">
-            <summary>Posso usar no iPhone?</summary>
-            <p>Sim. Use o <a href="https://itaca123.github.io/afripay-web/app/">link permanente iOS</a> (o mesmo endereço redirecciona para TestFlight quando estiver activo). Enquanto isso, também pode usar a <a href="app/">app web</a> no Safari.</p>
+            <summary data-i18n="faq4Q">Posso usar no iPhone?</summary>
+            <p data-i18n="faq4A">Sim. Use o link permanente iOS (o mesmo endereço redirecciona para TestFlight quando estiver activo). Enquanto isso, também pode usar a app web no Safari.</p>
           </details>
           <details class="faq-item">
-            <summary>Como contacto o suporte?</summary>
-            <p>Envie email para <a href="mailto:suporte@afripay.com" style="color:#fb923c">suporte@afripay.com</a>. Para parcerias comerciais: <a href="mailto:parceiros@afripay.com" style="color:#fb923c">parceiros@afripay.com</a>.</p>
+            <summary data-i18n="faq5Q">Como contacto o suporte?</summary>
+            <p data-i18n="faq5A">Envie email para suporte@afripay.com. Para parcerias comerciais: parceiros@afripay.com.</p>
           </details>
         </div>
       </div>
@@ -297,26 +295,26 @@
 
     <section class="cta-band" id="download">
       <div class="container">
-        <h2>Descarregar a app de teste</h2>
-        <p>Android: descarrega o APK ou copia o link. iOS: usa o link permanente (redirecciona para TestFlight quando disponível).</p>
+        <h2 data-i18n="ctaTitle">Descarregar a app de teste</h2>
+        <p data-i18n="ctaLead">Android: descarrega o APK ou copia o link. iOS: usa o link permanente (redirecciona para TestFlight quando disponível).</p>
         <a href="https://swjaxhrxznnjcqyezgbx.supabase.co/storage/v1/object/public/app-releases/afripay.apk" class="btn btn-primary btn-lg btn-download" id="ctaDownload" download="AfriPay-teste.apk">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="22" height="22" aria-hidden="true"><path d="M12 3v12m0 0l4-4m-4 4l-4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2"/></svg>
-          Descarregar APK Android
+          <span data-i18n="ctaApk">Descarregar APK Android</span>
         </a>
         <p class="cta-link-line">
-          Link directo:
+          <span data-i18n="ctaDirect">Link directo:</span>
           <a href="https://swjaxhrxznnjcqyezgbx.supabase.co/storage/v1/object/public/app-releases/afripay.apk" id="ctaApkHref">APK</a>
-          · <button type="button" class="linkish" id="copyApkLinkCta">Copiar</button>
+          · <button type="button" class="linkish" id="copyApkLinkCta" data-i18n="copy">Copiar</button>
         </p>
         <p class="cta-link-line">
-          iOS permanente:
+          <span data-i18n="ctaIos">iOS permanente:</span>
           <a href="https://itaca123.github.io/afripay-web/app/" id="ctaIosHref">ios.html</a>
-          · <button type="button" class="linkish" id="copyIosLinkCta">Copiar</button>
-          · <a href="app/">app web</a>
+          · <button type="button" class="linkish" id="copyIosLinkCta" data-i18n="copy">Copiar</button>
+          · <a href="app/" data-i18n="heroWeb">app web</a>
         </p>
         <div class="store-badges">
-          <span class="store-badge">Google Play — em breve</span>
-          <span class="store-badge">App web (Safari)</span>
+          <span class="store-badge" data-i18n="storePlay">Google Play — em breve</span>
+          <span class="store-badge" data-i18n="storeWeb">App web (Safari)</span>
         </div>
       </div>
     </section>
@@ -330,34 +328,55 @@
             <img src="assets/logo.png" width="36" height="36" alt="">
             AfriPay
           </a>
-          <p style="margin-top:12px; max-width:280px">Tecnologia financeira para integração regional. Unimos redes e eliminamos fronteiras.</p>
+          <p style="margin-top:12px; max-width:280px" data-i18n="footerTag">Tecnologia financeira para integração regional. Unimos redes e eliminamos fronteiras.</p>
         </div>
         <div>
-          <h4>Produto</h4>
+          <h4 data-i18n="footerProduct">Produto</h4>
           <ul>
-            <li><a href="#funcionalidades">Funcionalidades</a></li>
-            <li><a href="#agentes">Agentes</a></li>
+            <li><a href="#funcionalidades" data-i18n="navFeatures">Funcionalidades</a></li>
+            <li><a href="#agentes" data-i18n="navAgents">Agentes</a></li>
             <li><a href="https://swjaxhrxznnjcqyezgbx.supabase.co/storage/v1/object/public/app-releases/afripay.apk">Download APK</a></li>
             <li><a href="https://itaca123.github.io/afripay-web/app/">Download iOS</a></li>
-            <li><a href="app/">App web</a></li>
+            <li><a href="app/" data-i18n="navAppWeb">App web</a></li>
           </ul>
         </div>
         <div>
-          <h4>Legal &amp; contacto</h4>
+          <h4 data-i18n="footerLegal">Legal &amp; contacto</h4>
           <ul>
             <li><a href="mailto:suporte@afripay.com">suporte@afripay.com</a></li>
             <li><a href="mailto:parceiros@afripay.com">parceiros@afripay.com</a></li>
-            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#faq" data-i18n="navFaq">FAQ</a></li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
-        <span>© 2026 AfriPay. Todos os direitos reservados.</span>
-        <span>Angola · República Democrática do Congo</span>
+        <span data-i18n="footerCopy">© 2026 AfriPay. Todos os direitos reservados.</span>
+        <span data-i18n="footerMarkets">Angola · República Democrática do Congo</span>
       </div>
     </div>
   </footer>
 
+  <div class="country-dock" role="group" aria-label="Country / language">
+    <span class="country-dock-label" data-i18n="countryHint">Escolha o país</span>
+    <div class="country-dock-buttons">
+      <button type="button" class="country-btn is-active" data-country="AO" aria-pressed="true">
+        <span class="country-flag" aria-hidden="true">🇦🇴</span>
+        <span class="country-meta">
+          <strong data-i18n="countryAo">Angola</strong>
+          <small data-i18n="countryLangAo">Português</small>
+        </span>
+      </button>
+      <button type="button" class="country-btn" data-country="CD" aria-pressed="false">
+        <span class="country-flag" aria-hidden="true">🇨🇩</span>
+        <span class="country-meta">
+          <strong data-i18n="countryCd">RD Congo</strong>
+          <small data-i18n="countryLangCd">Français</small>
+        </span>
+      </button>
+    </div>
+  </div>
+
+  <script src="i18n.js"></script>
   <script>
     document.getElementById('menuToggle')?.addEventListener('click', () => {
       document.getElementById('navLinks')?.classList.toggle('open');
@@ -389,9 +408,20 @@
       try {
         await navigator.clipboard.writeText(text);
         if (btn) {
-          const old = btn.textContent;
-          btn.textContent = 'Copiado!';
-          setTimeout(() => { btn.textContent = old; }, 1600);
+          const key = btn.getAttribute('data-i18n');
+          btn.textContent = window.__afripayI18n?.dict?.copied || 'Copiado!';
+          setTimeout(() => {
+            const dict = window.__afripayI18n?.dict;
+            if (key && dict?.[key]) {
+              btn.textContent = dict[key];
+            } else if (key === 'copyApk') {
+              btn.textContent = 'Copiar APK';
+            } else if (key === 'copyIos') {
+              btn.textContent = 'Copiar iOS';
+            } else {
+              btn.textContent = 'Copiar';
+            }
+          }, 1600);
         }
       } catch {
         alert('Copie o link: ' + text);

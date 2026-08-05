@@ -701,3 +701,90 @@ section {
     display: none;
   }
 }
+
+/* Country / language dock — canto inferior direito */
+.country-dock {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 200;
+  display: grid;
+  gap: 8px;
+  padding: 12px;
+  border-radius: 16px;
+  background: rgba(7, 26, 46, 0.94);
+  border: 1px solid rgba(148, 163, 184, 0.28);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(12px);
+  max-width: min(280px, calc(100vw - 32px));
+}
+
+.country-dock-label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.country-dock-buttons {
+  display: grid;
+  gap: 8px;
+}
+
+.country-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  text-align: left;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--text);
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s, transform 0.15s;
+}
+
+.country-btn:hover {
+  transform: translateY(-1px);
+  border-color: rgba(234, 88, 12, 0.45);
+}
+
+.country-btn.is-active {
+  border-color: var(--ap-accent, #ea580c);
+  background: rgba(234, 88, 12, 0.16);
+}
+
+.country-flag {
+  font-size: 1.45rem;
+  line-height: 1;
+}
+
+.country-meta {
+  display: grid;
+  gap: 2px;
+}
+
+.country-meta strong {
+  font-size: 0.92rem;
+}
+
+.country-meta small {
+  color: var(--muted);
+  font-size: 0.75rem;
+}
+
+@media (max-width: 520px) {
+  .country-dock {
+    left: 12px;
+    right: 12px;
+    bottom: 12px;
+    max-width: none;
+  }
+
+  .country-dock-buttons {
+    grid-template-columns: 1fr 1fr;
+  }
+}
