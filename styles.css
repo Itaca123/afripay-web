@@ -1,16 +1,34 @@
-/* AfriPay.com — site institucional */
+/* AfriPay — site institucional
+ * Paleta alinhada com a app Flutter + admin:
+ * lib/presentation/theme/afripay_colors.dart · admin-web/src/brand-tokens.css
+ * primary #0A2540 · accent #EA580C · background #F8FAFC
+ */
 :root {
-  --bg: #0b0f19;
-  --bg-elevated: rgba(255, 255, 255, 0.03);
-  --border: rgba(255, 255, 255, 0.08);
-  --text: #f3f4f6;
-  --muted: #9ca3af;
-  --dim: #6b7280;
-  --brand: #10b981;
-  --brand-hover: #059669;
-  --brand-soft: rgba(16, 185, 129, 0.12);
-  --orange: #ff8000;
-  --blue: #33b5ff;
+  --ap-primary: #0a2540;
+  --ap-primary-dark: #071a2e;
+  --ap-primary-light: #1e3a5f;
+  --ap-accent: #ea580c;
+  --ap-accent-dark: #c2410c;
+  --ap-accent-light: #fb923c;
+  --ap-bg: #f8fafc;
+  --ap-surface: #ffffff;
+  --ap-text: #111827;
+  --ap-text-secondary: #4b5563;
+  --ap-on-accent: #ffffff;
+  --ap-border: #e2e8f0;
+  --ap-muted: #94a3b8;
+
+  --bg: var(--ap-primary-dark);
+  --bg-elevated: rgba(255, 255, 255, 0.04);
+  --border: rgba(148, 163, 184, 0.22);
+  --text: #f1f5f9;
+  --muted: var(--ap-muted);
+  --dim: #64748b;
+  --brand: var(--ap-accent);
+  --brand-hover: var(--ap-accent-dark);
+  --brand-soft: rgba(234, 88, 12, 0.14);
+  --orange: var(--ap-accent);
+  --blue: var(--ap-primary-light);
   --radius: 16px;
   --radius-lg: 24px;
   --max: 1120px;
@@ -55,7 +73,7 @@ img {
   inset: 0 0 auto;
   z-index: 100;
   height: var(--nav-h);
-  background: rgba(11, 15, 25, 0.82);
+  background: rgba(7, 26, 46, 0.88);
   border-bottom: 1px solid var(--border);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
@@ -135,8 +153,8 @@ img {
 
 .btn-primary {
   background: var(--brand);
-  color: #04120d;
-  box-shadow: 0 8px 24px rgba(16, 185, 129, 0.28);
+  color: var(--ap-on-accent);
+  box-shadow: 0 8px 24px rgba(234, 88, 12, 0.32);
 }
 
 .btn-primary:hover {
@@ -207,8 +225,7 @@ img {
 button.linkish {
   background: none;
   border: 0;
-  color: #34d399;
-  cursor: pointer;
+  color: var(--ap-accent-light);
   font: inherit;
   text-decoration: underline;
   padding: 0;
@@ -228,7 +245,7 @@ button.linkish {
   right: -80px;
   width: 480px;
   height: 480px;
-  background: radial-gradient(circle, rgba(16, 185, 129, 0.15), transparent 70%);
+  background: radial-gradient(circle, rgba(234, 88, 12, 0.16), transparent 70%);
   pointer-events: none;
 }
 
@@ -239,7 +256,7 @@ button.linkish {
   left: -60px;
   width: 360px;
   height: 360px;
-  background: radial-gradient(circle, rgba(51, 181, 255, 0.1), transparent 70%);
+  background: radial-gradient(circle, rgba(30, 58, 95, 0.55), transparent 70%);
   pointer-events: none;
 }
 
@@ -255,14 +272,14 @@ button.linkish {
 .badge {
   display: inline-block;
   background: var(--brand-soft);
-  color: #34d399;
+  color: var(--ap-accent-light);
   padding: 6px 14px;
   border-radius: 999px;
   font-size: 0.8rem;
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.06em;
-  border: 1px solid rgba(16, 185, 129, 0.25);
+  border: 1px solid rgba(234, 88, 12, 0.35);
   margin-bottom: 20px;
 }
 
@@ -275,7 +292,7 @@ button.linkish {
 }
 
 .gradient-text {
-  background: linear-gradient(135deg, #fff 30%, #34d399 100%);
+  background: linear-gradient(135deg, #fff 25%, var(--ap-accent-light) 100%);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -422,7 +439,7 @@ section {
 }
 
 .feature:hover {
-  border-color: rgba(16, 185, 129, 0.35);
+  border-color: rgba(234, 88, 12, 0.4);
   transform: translateY(-4px);
 }
 
@@ -432,7 +449,7 @@ section {
 }
 
 .feature h3 {
-  color: #34d399;
+  color: var(--ap-accent-light);
   font-size: 1.1rem;
   margin-bottom: 10px;
 }
@@ -453,11 +470,11 @@ section {
   padding: 32px;
   border-radius: var(--radius-lg);
   border: 1px solid var(--border);
-  background: linear-gradient(145deg, rgba(255, 128, 0, 0.06), transparent);
+  background: linear-gradient(145deg, rgba(234, 88, 12, 0.1), transparent);
 }
 
 .corridor.rdc {
-  background: linear-gradient(145deg, rgba(51, 181, 255, 0.08), transparent);
+  background: linear-gradient(145deg, rgba(30, 58, 95, 0.55), transparent);
 }
 
 .corridor h3 {
@@ -572,7 +589,7 @@ section {
 .cta-band {
   text-align: center;
   padding: 80px 0;
-  background: radial-gradient(ellipse at center, rgba(16, 185, 129, 0.12), transparent 65%);
+  background: radial-gradient(ellipse at center, rgba(234, 88, 12, 0.14), transparent 65%);
 }
 
 .cta-band h2 {
