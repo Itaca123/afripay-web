@@ -1,0 +1,5 @@
+/portaldoadministradorAfripay/assets/*   /assets/:splat   200
+/portaldoadministradorAfripay/favicon.svg /favicon.svg    200
+/portaldoadministradorAfripay/*          /index.html      200
+/portaldoadministradorAfripay            /index.html      200
+/                                        /portaldoadministradorAfripay/   302
