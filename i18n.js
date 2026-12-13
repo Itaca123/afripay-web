@@ -9,7 +9,7 @@
     pt: {
       docTitle: 'AfriPay — Pagamentos Transfronteiriços | Angola & RDC',
       metaDesc:
-        'AfriPay — pagamentos transfronteiriços entre Angola e a RDC. Mobile money, liquidação em USD, KYC Didit, rede de agentes e pagamentos QR.',
+        'AfriPay — pagamentos entre Angola e a RDC. Verificação de identidade em implementação. Rede de agentes com localização em fase de teste. Depósitos com parceiros, EMIS e Multicaixa: em breve.',
       navHow: 'Como funciona',
       navFeatures: 'Funcionalidades',
       navCorridors: 'Corredores',
@@ -23,7 +23,7 @@
       heroTitle: 'Pagamentos transfronteiriços ',
       heroTitleAccent: 'sem barreiras.',
       heroLead:
-        'A AfriPay liga carteiras móveis e contas digitais entre Angola e a RDC. Liquidação estável em USD, verificação de identidade integrada e uma rede de agentes para depositar ou levantar dinheiro perto de si.',
+        'A AfriPay liga Angola e a RDC. A verificação de identidade está em implementação. Depósitos com parceiros e pagamentos EMIS ou Multicaixa: em breve. A rede de agentes continua, com a localização em fase de teste.',
       heroApk: 'Descarregar APK',
       heroIos: 'iOS — link permanente',
       heroWeb: 'App web',
@@ -35,8 +35,8 @@
         'Versão de teste 1.0.5+6 • Android: APK no Storage. iOS: link permanente (redirecciona quando TestFlight estiver activo). Não usar afripay.com — domínio de terceiros.',
       whyTitle: 'Porquê a AfriPay?',
       whyUsd: 'Liquidação estável entre corredores',
-      whyKyc: 'Identidade verificada antes de operar',
-      whyQr: 'Pagamentos com screening anti-fraude',
+      whyKyc: 'Verificação de identidade em implementação. Em breve.',
+      whyQr: 'Pagamentos QR. EMIS e Multicaixa: em breve.',
       whyAgents: 'Cash-in e cash-out por geolocalização',
       howLabel: 'Simples',
       howTitle: 'Como funciona',
@@ -46,75 +46,67 @@
       how1Body:
         'Registe-se, escolha o seu mercado (Angola ou RDC) e complete a verificação de identidade com documento oficial.',
       how2Title: 'Carregue ou envie',
-      how2Body:
-        'Deposite na carteira via parceiros de pagamento ou transfira para outro utilizador AfriPay no outro país.',
+      how2Body: 'Depósitos com parceiros de pagamento: em breve.',
       how3Title: 'Levante perto de si',
       how3Body:
-        'Encontre agentes no mapa, pague com QR AfriPay ou EMIS, e acompanhe tudo em tempo real na app.',
+        'A rede de agentes continua, com a localização em fase de teste. Pagamentos EMIS e Multicaixa: em breve.',
       featLabel: 'Plataforma',
       featTitle: 'Tudo o que precisa num só lugar',
       featLead:
-        'Desenhada para utilizadores finais, agentes bancários e conformidade regulatória regional.',
+        'Para o uso entre Angola e a RDC. A verificação de identidade está em implementação.',
       feat1Title: 'Corredor Angola ↔ RDC',
       feat1Body:
         'Transferências locais e transfronteiriças com conversão via USD para reduzir risco cambial e acelerar a liquidação.',
-      feat2Title: 'KYC com Didit',
-      feat2Body:
-        'Verificação automática de documentos. O estado da conta actualiza-se na app assim que a análise é concluída.',
+      feat2Title: 'Verificação de identidade',
+      feat2Body: 'Verificação de identidade em implementação. Em breve.',
       feat3Title: 'Rede de agentes',
       feat3Body:
-        'Mapa e lista de agentes próximos com stock físico, para cash-in e cash-out onde não há banco à porta.',
+        'A rede de agentes continua. A localização do agente está em fase de teste.',
       feat4Title: 'Pagamentos QR',
       feat4Body:
-        'Pague com QR AfriPay ou EMIS. Cada pagamento passa por screening de parceiro e monitorização anti-fraude.',
+        'Pagamentos QR na app. EMIS, Multicaixa e verificação por parceiros: em breve.',
       feat5Title: 'PIN da carteira',
       feat5Body:
         'Operações sensíveis protegidas por PIN definido pelo utilizador, com sessão segura na app.',
       feat6Title: 'Tempo real',
       feat6Body:
-        'Saldos, perfil e estado KYC sincronizados via Supabase Realtime — sem precisar de actualizar manualmente.',
+        'O saldo e o perfil ficam na conta de quem iniciou sessão, isolados dos outros utilizadores.',
       mktLabel: 'Mercados',
       mktTitle: 'Dois países, uma só plataforma',
-      mktLead:
-        'Integração com operadoras e parceiros de pagamento líderes em cada mercado.',
+      mktLead: 'Integrações com operadoras de mobile money em preparação.',
       aoBody:
         'Conta em Kwanza (AOA) com liquidação e tesouraria alinhadas ao ecossistema local.',
-      aoLi1: 'Unitel Money e parceiros EMIS',
-      aoLi2: 'Depósitos e levantamentos via agentes',
+      aoLi1: 'Integrações com operadoras de mobile money em preparação.',
+      aoLi2:
+        'Depósitos com parceiros: em breve. A rede de agentes continua, com localização em fase de teste.',
       aoLi3: 'Transferências locais e para a RDC',
       cdTitle: 'República Democrática do Congo',
       cdBody:
         'Conta em USD no corredor congolês, adequada ao uso regional de dólar digital.',
-      cdLi1: 'M-Pesa e carteiras parceiras',
-      cdLi2: 'QR e pagamentos interoperáveis',
+      cdLi1: 'Integrações com operadoras de mobile money em preparação.',
+      cdLi2: 'Pagamentos EMIS e Multicaixa: em breve.',
       cdLi3: 'Receba e envie a partir de Angola',
       bizLabel: 'Para negócios',
       bizTitle: 'Seja um agente AfriPay',
       bizLead:
-        'Monetize o fluxo de cash-in e cash-out na sua zona. A app mostra a sua localização a clientes próximos e gere o stock físico disponível.',
+        'A rede de agentes continua. A localização do agente está em fase de teste.',
       bizLi1: 'Painel dedicado para agentes bancários',
       bizLi2: 'Transacções e saldo de tesouraria visíveis',
       bizLi3: 'Mais clientes através da geolocalização',
       bizCta: 'Instalar app e registar como agente',
-      opsTitle: 'Operadoras suportadas (em expansão)',
-      opsBody:
-        'Unitel Money, M-Pesa, Multicaixa Express, Orange Money e parceiros EMIS — com arquitectura pronta para novos rails de pagamento.',
+      opsTitle: 'Operadoras',
+      opsBody: 'Integrações com operadoras de mobile money em preparação.',
       secLabel: 'Confiança',
-      secTitle: 'Segurança e conformidade',
+      secTitle: 'Segurança',
       secLead:
-        'Construído com práticas de fintech moderna: identidade verificada, dados isolados e webhooks assinados.',
+        'Cada utilizador só acede aos seus dados. A carteira tem um PIN. A verificação de identidade está em implementação.',
       sec1Title: 'Row Level Security (RLS)',
       sec1Body:
-        'Cada utilizador acede apenas aos seus dados no Supabase. Saldos e movimentos não são visíveis entre contas.',
-      sec2Title: 'Verificação Didit',
-      sec2Body:
-        'Documentos analisados por parceiro certificado; decisão final via webhook seguro para o perfil.',
-      sec3Title: 'Screening de pagamentos QR',
-      sec3Body:
-        'Validação de parceiro EMIS e monitorização Didit antes de debitar a carteira em pagamentos QR.',
-      sec4Title: 'Infraestrutura em nuvem',
-      sec4Body:
-        'Edge Functions, base de dados gerida e segredos de API guardados fora da app móvel.',
+        'Cada utilizador acede apenas aos seus dados. Saldos e movimentos não são visíveis entre contas.',
+      sec2Title: 'PIN da carteira',
+      sec2Body: 'Operações sensíveis da carteira pedem o PIN definido pelo utilizador.',
+      sec3Title: 'Dados isolados por utilizador',
+      sec3Body: 'Os dados de uma conta não são mostrados a outra conta.',
       faqLabel: 'Ajuda',
       faqTitle: 'Perguntas frequentes',
       faq1Q: 'A app está disponível na Play Store?',
@@ -124,8 +116,7 @@
       faq2A:
         'Sim. A AfriPay é uma carteira digital online. Para encontrar agentes e sincronizar saldos é necessária ligação à Internet.',
       faq3Q: 'Quanto tempo demora a verificação KYC?',
-      faq3A:
-        'Após enviar o documento, a análise pode ser automática (Didit) ou manual no portal admin. Recebe a confirmação na app.',
+      faq3A: 'Verificação de identidade em implementação. Em breve.',
       faq4Q: 'Posso usar no iPhone?',
       faq4A:
         'Sim. Use o link permanente iOS (o mesmo endereço redirecciona para TestFlight quando estiver activo). Enquanto isso, também pode usar a app web no Safari.',
@@ -157,7 +148,7 @@
     fr: {
       docTitle: 'AfriPay — Paiements transfrontaliers | Angola & RDC',
       metaDesc:
-        'AfriPay — paiements transfrontaliers entre l’Angola et la RDC. Mobile money, règlement en USD, KYC Didit, réseau d’agents et paiements QR.',
+        'AfriPay — paiements entre l’Angola et la RDC. Vérification d’identité en cours de mise en place. Réseau d’agents avec localisation en phase de test. Dépôts partenaires, EMIS et Multicaixa : bientôt.',
       navHow: 'Comment ça marche',
       navFeatures: 'Fonctionnalités',
       navCorridors: 'Corridors',
@@ -171,7 +162,7 @@
       heroTitle: 'Paiements transfrontaliers ',
       heroTitleAccent: 'sans barrières.',
       heroLead:
-        'AfriPay relie les portefeuilles mobiles et comptes numériques entre l’Angola et la RDC. Règlement stable en USD, vérification d’identité intégrée et un réseau d’agents pour déposer ou retirer près de chez vous.',
+        'AfriPay relie l’Angola et la RDC. La vérification d’identité est en cours de mise en place. Dépôts partenaires et paiements EMIS ou Multicaixa : bientôt. Le réseau d’agents continue, avec la localisation en phase de test.',
       heroApk: 'Télécharger l’APK',
       heroIos: 'iOS — lien permanent',
       heroWeb: 'App web',
@@ -183,8 +174,8 @@
         'Version de test 1.0.5+6 • Android : APK sur Storage. iOS : lien permanent (redirige quand TestFlight est actif). Ne pas utiliser afripay.com — domaine tiers.',
       whyTitle: 'Pourquoi AfriPay ?',
       whyUsd: 'Règlement stable entre corridors',
-      whyKyc: 'Identité vérifiée avant d’opérer',
-      whyQr: 'Paiements avec contrôle anti-fraude',
+      whyKyc: 'Vérification d’identité en cours de mise en place. Bientôt.',
+      whyQr: 'Paiements QR. EMIS et Multicaixa : bientôt.',
       whyAgents: 'Cash-in et cash-out par géolocalisation',
       howLabel: 'Simple',
       howTitle: 'Comment ça marche',
@@ -194,75 +185,67 @@
       how1Body:
         'Inscrivez-vous, choisissez votre marché (Angola ou RDC) et complétez la vérification d’identité avec un document officiel.',
       how2Title: 'Déposez ou envoyez',
-      how2Body:
-        'Alimentez le portefeuille via des partenaires de paiement ou transférez vers un autre utilisateur AfriPay dans l’autre pays.',
+      how2Body: 'Dépôts via des partenaires de paiement : bientôt.',
       how3Title: 'Retirez près de chez vous',
       how3Body:
-        'Trouvez des agents sur la carte, payez avec QR AfriPay ou EMIS, et suivez tout en temps réel dans l’app.',
+        'Le réseau d’agents continue, avec la localisation en phase de test. Paiements EMIS et Multicaixa : bientôt.',
       featLabel: 'Plateforme',
       featTitle: 'Tout ce dont vous avez besoin',
       featLead:
-        'Conçue pour les utilisateurs finaux, les agents bancaires et la conformité réglementaire régionale.',
+        'Pour l’usage entre l’Angola et la RDC. La vérification d’identité est en cours de mise en place.',
       feat1Title: 'Corridor Angola ↔ RDC',
       feat1Body:
         'Transferts locaux et transfrontaliers avec conversion via USD pour réduire le risque de change et accélérer le règlement.',
-      feat2Title: 'KYC avec Didit',
-      feat2Body:
-        'Vérification automatique des documents. Le statut du compte se met à jour dans l’app dès que l’analyse est terminée.',
+      feat2Title: 'Vérification d’identité',
+      feat2Body: 'Vérification d’identité en cours de mise en place. Bientôt.',
       feat3Title: 'Réseau d’agents',
       feat3Body:
-        'Carte et liste d’agents proches avec stock physique, pour cash-in et cash-out là où il n’y a pas de banque à proximité.',
+        'Le réseau d’agents continue. La localisation de l’agent est en phase de test.',
       feat4Title: 'Paiements QR',
       feat4Body:
-        'Payez avec QR AfriPay ou EMIS. Chaque paiement passe par un contrôle partenaire et une surveillance anti-fraude.',
+        'Paiements QR dans l’app. EMIS, Multicaixa et vérification par des partenaires : bientôt.',
       feat5Title: 'PIN du portefeuille',
       feat5Body:
         'Opérations sensibles protégées par un PIN défini par l’utilisateur, avec session sécurisée dans l’app.',
       feat6Title: 'Temps réel',
       feat6Body:
-        'Soldes, profil et statut KYC synchronisés via Supabase Realtime — sans actualisation manuelle.',
+        'Le solde et le profil restent sur le compte de la personne connectée, isolés des autres utilisateurs.',
       mktLabel: 'Marchés',
       mktTitle: 'Deux pays, une seule plateforme',
-      mktLead:
-        'Intégration avec les opérateurs et partenaires de paiement leaders de chaque marché.',
+      mktLead: 'Intégrations avec les opérateurs de mobile money en préparation.',
       aoBody:
         'Compte en Kwanza (AOA) avec règlement et trésorerie alignés sur l’écosystème local.',
-      aoLi1: 'Unitel Money et partenaires EMIS',
-      aoLi2: 'Dépôts et retraits via agents',
+      aoLi1: 'Intégrations avec les opérateurs de mobile money en préparation.',
+      aoLi2:
+        'Dépôts partenaires : bientôt. Le réseau d’agents continue, avec la localisation en phase de test.',
       aoLi3: 'Transferts locaux et vers la RDC',
       cdTitle: 'République démocratique du Congo',
       cdBody:
         'Compte en USD sur le corridor congolais, adapté à l’usage régional du dollar numérique.',
-      cdLi1: 'M-Pesa et portefeuilles partenaires',
-      cdLi2: 'QR et paiements interoperables',
+      cdLi1: 'Intégrations avec les opérateurs de mobile money en préparation.',
+      cdLi2: 'Paiements EMIS et Multicaixa : bientôt.',
       cdLi3: 'Recevez et envoyez depuis l’Angola',
       bizLabel: 'Pour les entreprises',
       bizTitle: 'Devenez agent AfriPay',
       bizLead:
-        'Monétisez le flux de cash-in et cash-out dans votre zone. L’app montre votre position aux clients proches et gère le stock physique disponible.',
+        'Le réseau d’agents continue. La localisation de l’agent est en phase de test.',
       bizLi1: 'Tableau de bord dédié aux agents bancaires',
       bizLi2: 'Transactions et solde de trésorerie visibles',
       bizLi3: 'Plus de clients grâce à la géolocalisation',
       bizCta: 'Installer l’app et s’inscrire comme agent',
-      opsTitle: 'Opérateurs pris en charge (en expansion)',
-      opsBody:
-        'Unitel Money, M-Pesa, Multicaixa Express, Orange Money et partenaires EMIS — architecture prête pour de nouveaux rails de paiement.',
+      opsTitle: 'Opérateurs',
+      opsBody: 'Intégrations avec les opérateurs de mobile money en préparation.',
       secLabel: 'Confiance',
-      secTitle: 'Sécurité et conformité',
+      secTitle: 'Sécurité',
       secLead:
-        'Construit avec des pratiques fintech modernes : identité vérifiée, données isolées et webhooks signés.',
+        'Chaque utilisateur n’accède qu’à ses données. Le portefeuille a un PIN. La vérification d’identité est en cours de mise en place.',
       sec1Title: 'Row Level Security (RLS)',
       sec1Body:
-        'Chaque utilisateur n’accède qu’à ses données dans Supabase. Soldes et mouvements ne sont pas visibles entre comptes.',
-      sec2Title: 'Vérification Didit',
-      sec2Body:
-        'Documents analysés par un partenaire certifié ; décision finale via webhook sécurisé vers le profil.',
-      sec3Title: 'Contrôle des paiements QR',
-      sec3Body:
-        'Validation partenaire EMIS et surveillance Didit avant de débiter le portefeuille sur les paiements QR.',
-      sec4Title: 'Infrastructure cloud',
-      sec4Body:
-        'Edge Functions, base de données gérée et secrets d’API stockés hors de l’app mobile.',
+        'Chaque utilisateur n’accède qu’à ses données. Soldes et mouvements ne sont pas visibles entre comptes.',
+      sec2Title: 'PIN du portefeuille',
+      sec2Body: 'Les opérations sensibles du portefeuille demandent le PIN choisi par l’utilisateur.',
+      sec3Title: 'Données isolées par utilisateur',
+      sec3Body: 'Les données d’un compte ne sont pas montrées à un autre compte.',
       faqLabel: 'Aide',
       faqTitle: 'Questions fréquentes',
       faq1Q: 'L’app est-elle disponible sur le Play Store ?',
@@ -272,8 +255,7 @@
       faq2A:
         'Oui. AfriPay est un portefeuille numérique en ligne. Pour trouver des agents et synchroniser les soldes, une connexion Internet est nécessaire.',
       faq3Q: 'Combien dure la vérification KYC ?',
-      faq3A:
-        'Après l’envoi du document, l’analyse peut être automatique (Didit) ou manuelle dans le portail admin. Vous recevez la confirmation dans l’app.',
+      faq3A: 'Vérification d’identité en cours de mise en place. Bientôt.',
       faq4Q: 'Puis-je l’utiliser sur iPhone ?',
       faq4A:
         'Oui. Utilisez le lien permanent iOS (la même adresse redirige vers TestFlight quand il est actif). Vous pouvez aussi utiliser l’app web dans Safari.',
