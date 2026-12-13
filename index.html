@@ -12,6 +12,8 @@
   <meta property="og:url" content="https://itaca123.github.io/afripay-web/">
   <title>AfriPay — Pagamentos Transfronteiriços | Angola &amp; RDC</title>
   <link rel="icon" type="image/png" href="assets/logo.png">
+  <link rel="apple-touch-icon" href="assets/logo.png">
+  <meta property="og:image" content="https://itaca123.github.io/afripay-web/assets/logo.png">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -65,14 +67,14 @@
             <a href="app/" class="btn btn-secondary btn-lg" data-i18n="heroWeb">App web</a>
           </div>
           <div class="download-copy-box" id="apkCopyBox">
-            <label for="apkLinkInput" data-i18n="labelApk">Android — link APK (copiar)</label>
+            <p data-i18n="labelApk">Android — link APK (copiar)</p>
             <div class="download-copy-row">
-              <input id="apkLinkInput" type="text" readonly value="https://swjaxhrxznnjcqyezgbx.supabase.co/storage/v1/object/public/app-releases/afripay.apk" />
+              <p id="apkLinkInput" class="copy-url">https://swjaxhrxznnjcqyezgbx.supabase.co/storage/v1/object/public/app-releases/afripay.apk</p>
               <button type="button" class="btn btn-secondary" id="copyApkLink" data-i18n="copyApk">Copiar APK</button>
             </div>
-            <label for="iosLinkInput" style="margin-top:0.75rem" data-i18n="labelIos">Safari — app web (copiar)</label>
+            <p style="margin-top:0.75rem" data-i18n="labelIos">Safari — app web (copiar)</p>
             <div class="download-copy-row">
-              <input id="iosLinkInput" type="text" readonly value="https://itaca123.github.io/afripay-web/app/" />
+              <p id="iosLinkInput" class="copy-url">https://itaca123.github.io/afripay-web/app/</p>
               <button type="button" class="btn btn-secondary" id="copyIosLink" data-i18n="copyIos">Copiar link</button>
             </div>
             <p class="hero-note" style="margin-top:0.6rem">
@@ -86,7 +88,7 @@
           <div class="stat-row">
             <div class="stat">
               <strong>USD</strong>
-              <span data-i18n="whyUsd">Liquidação estável entre corredores</span>
+              <span data-i18n="whyUsd">Taxa pública da plataforma, quando o serviço responde.</span>
             </div>
             <div class="stat">
               <strong>KYC</strong>
@@ -144,7 +146,7 @@
           <article class="feature">
             <div class="feature-icon">💱</div>
             <h3 data-i18n="feat1Title">Corredor Angola ↔ RDC</h3>
-            <p data-i18n="feat1Body">Transferências locais e transfronteiriças com conversão via USD para reduzir risco cambial e acelerar a liquidação.</p>
+            <p data-i18n="feat1Body">Corredor Angola e RDC no teste fechado. A taxa mostrada, quando o serviço responde, é a taxa pública da plataforma.</p>
           </article>
           <article class="feature">
             <div class="feature-icon">🪪</div>
@@ -186,7 +188,7 @@
           <article class="corridor">
             <div class="flag">🇦🇴</div>
             <h3 data-i18n="countryAo">Angola</h3>
-            <p data-i18n="aoBody">Conta em Kwanza (AOA) com liquidação e tesouraria alinhadas ao ecossistema local.</p>
+            <p data-i18n="aoBody">Angola, no teste fechado.</p>
             <ul>
               <li data-i18n="aoLi1">Integrações com operadoras de mobile money em preparação.</li>
               <li data-i18n="aoLi2">Depósitos com parceiros: em breve. A rede de agentes continua, com localização em fase de teste.</li>
@@ -196,7 +198,7 @@
           <article class="corridor rdc">
             <div class="flag">🇨🇩</div>
             <h3 data-i18n="cdTitle">República Democrática do Congo</h3>
-            <p data-i18n="cdBody">Conta em USD no corredor congolês, adequada ao uso regional de dólar digital.</p>
+            <p data-i18n="cdBody">República Democrática do Congo, no teste fechado.</p>
             <ul>
               <li data-i18n="cdLi1">Integrações com operadoras de mobile money em preparação.</li>
               <li data-i18n="cdLi2">Pagamentos EMIS e Multicaixa: em breve.</li>
@@ -316,10 +318,6 @@
           · <button type="button" class="linkish" id="copyIosLinkCta" data-i18n="copy">Copiar</button>
           · <a href="app/" data-i18n="heroWeb">app web</a>
         </p>
-        <div class="store-badges">
-          <span class="store-badge" data-i18n="storePlay">Google Play — em breve</span>
-          <span class="store-badge" data-i18n="storeWeb">App web (Safari)</span>
-        </div>
       </div>
     </section>
   </main>
@@ -405,9 +403,9 @@
     const iosAbsolute =
       'https://itaca123.github.io/afripay-web/app/';
     const apkInput = document.getElementById('apkLinkInput');
-    if (apkInput) apkInput.value = apkAbsolute;
+    if (apkInput) apkInput.textContent = apkAbsolute;
     const iosInput = document.getElementById('iosLinkInput');
-    if (iosInput) iosInput.value = iosAbsolute;
+    if (iosInput) iosInput.textContent = iosAbsolute;
     const ctaHref = document.getElementById('ctaApkHref');
     if (ctaHref) {
       ctaHref.href = apkAbsolute;

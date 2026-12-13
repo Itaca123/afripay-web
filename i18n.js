@@ -37,7 +37,7 @@
       heroNoteRest:
         'Só quem já tem conta pode iniciar sessão. Ainda não há aplicação nativa para iPhone. No iPhone, abra a app web no Safari.',
       whyTitle: 'Porquê a AfriPay?',
-      whyUsd: 'Liquidação estável entre corredores',
+      whyUsd: 'Taxa pública da plataforma, quando o serviço responde.',
       whyKyc: 'Verificação de identidade em implementação. Em breve.',
       whyQr: 'Pagamentos QR. EMIS e Multicaixa: em breve.',
       whyAgents: 'Localização em fase de teste, com painel próprio.',
@@ -62,7 +62,7 @@
         'Para o uso entre Angola e a RDC. A verificação de identidade está em implementação.',
       feat1Title: 'Corredor Angola ↔ RDC',
       feat1Body:
-        'Transferências locais e transfronteiriças com conversão via USD para reduzir risco cambial e acelerar a liquidação.',
+        'Corredor Angola e RDC no teste fechado. A taxa mostrada, quando o serviço responde, é a taxa pública da plataforma.',
       feat2Title: 'Verificação de identidade',
       feat2Body: 'Verificação de identidade em implementação. Em breve.',
       feat3Title: 'Rede de agentes',
@@ -80,15 +80,13 @@
       mktLabel: 'Mercados',
       mktTitle: 'Dois países, uma só plataforma',
       mktLead: 'Integrações com operadoras de mobile money em preparação.',
-      aoBody:
-        'Conta em Kwanza (AOA) com liquidação e tesouraria alinhadas ao ecossistema local.',
+      aoBody: 'Angola, no teste fechado.',
       aoLi1: 'Integrações com operadoras de mobile money em preparação.',
       aoLi2:
         'Depósitos com parceiros: em breve. A rede de agentes continua, com localização em fase de teste.',
       aoLi3: 'Transferências locais e para a RDC',
       cdTitle: 'República Democrática do Congo',
-      cdBody:
-        'Conta em USD no corredor congolês, adequada ao uso regional de dólar digital.',
+      cdBody: 'República Democrática do Congo, no teste fechado.',
       cdLi1: 'Integrações com operadoras de mobile money em preparação.',
       cdLi2: 'Pagamentos EMIS e Multicaixa: em breve.',
       cdLi3: 'Receba e envie a partir de Angola',
@@ -140,11 +138,10 @@
       copy: 'Copiar',
       copied: 'Copiado!',
       ctaIos: 'App web (Safari):',
-      storePlay: 'Google Play — em breve',
-      storeWeb: 'App web (Safari)',
       footerTag:
         'Tecnologia financeira para integração regional. Unimos redes e eliminamos fronteiras.',
       downloadBack: 'Voltar ao site',
+      downloadDocTitle: 'AfriPay — versão de teste',
       downloadTitle: 'Versão de teste',
       downloadAccount: 'Só quem já tem conta pode iniciar sessão. Novos registos em breve.',
       downloadNoIos:
@@ -236,7 +233,7 @@
       heroNoteRest:
         'Seules les personnes qui ont déjà un compte peuvent se connecter. Il n’y a pas encore d’application native pour iPhone. Sur iPhone, ouvrez l’app web dans Safari.',
       whyTitle: 'Pourquoi AfriPay ?',
-      whyUsd: 'Règlement stable entre corridors',
+      whyUsd: 'Taux public de la plateforme, quand le service répond.',
       whyKyc: 'Vérification d’identité en cours de mise en place. Bientôt.',
       whyQr: 'Paiements QR. EMIS et Multicaixa : bientôt.',
       whyAgents: 'Localisation en phase de test, avec un panneau propre.',
@@ -261,7 +258,7 @@
         'Pour l’usage entre l’Angola et la RDC. La vérification d’identité est en cours de mise en place.',
       feat1Title: 'Corridor Angola ↔ RDC',
       feat1Body:
-        'Transferts locaux et transfrontaliers avec conversion via USD pour réduire le risque de change et accélérer le règlement.',
+        'Corridor Angola et RDC dans le test fermé. Le taux affiché, quand le service répond, est le taux public de la plateforme.',
       feat2Title: 'Vérification d’identité',
       feat2Body: 'Vérification d’identité en cours de mise en place. Bientôt.',
       feat3Title: 'Réseau d’agents',
@@ -279,15 +276,13 @@
       mktLabel: 'Marchés',
       mktTitle: 'Deux pays, une seule plateforme',
       mktLead: 'Intégrations avec les opérateurs de mobile money en préparation.',
-      aoBody:
-        'Compte en Kwanza (AOA) avec règlement et trésorerie alignés sur l’écosystème local.',
+      aoBody: 'Angola, dans le test fermé.',
       aoLi1: 'Intégrations avec les opérateurs de mobile money en préparation.',
       aoLi2:
         'Dépôts partenaires : bientôt. Le réseau d’agents continue, avec la localisation en phase de test.',
       aoLi3: 'Transferts locaux et vers la RDC',
       cdTitle: 'République démocratique du Congo',
-      cdBody:
-        'Compte en USD sur le corridor congolais, adapté à l’usage régional du dollar numérique.',
+      cdBody: 'République démocratique du Congo, dans le test fermé.',
       cdLi1: 'Intégrations avec les opérateurs de mobile money en préparation.',
       cdLi2: 'Paiements EMIS et Multicaixa : bientôt.',
       cdLi3: 'Recevez et envoyez depuis l’Angola',
@@ -339,11 +334,10 @@
       copy: 'Copier',
       copied: 'Copié !',
       ctaIos: 'App web (Safari) :',
-      storePlay: 'Google Play — bientôt',
-      storeWeb: 'App web (Safari)',
       footerTag:
         'Technologie financière pour l’intégration régionale. Nous unissons les réseaux et effaçons les frontières.',
       downloadBack: 'Retour au site',
+      downloadDocTitle: 'AfriPay — version de test',
       downloadTitle: 'Version de test',
       downloadAccount:
         'Seules les personnes qui ont déjà un compte peuvent se connecter. Nouvelles inscriptions bientôt.',
