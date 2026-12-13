@@ -379,6 +379,13 @@ button.linkish {
   color: var(--muted);
 }
 
+.public-rate {
+  margin-top: 16px;
+  font-weight: 700;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
 /* Sections */
 section {
   padding: 72px 0;

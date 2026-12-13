@@ -41,6 +41,9 @@
       whyKyc: 'Verificação de identidade em implementação. Em breve.',
       whyQr: 'Pagamentos QR. EMIS e Multicaixa: em breve.',
       whyAgents: 'Localização em fase de teste, com painel próprio.',
+      rateLabel: 'Taxa pública',
+      rateLoading: 'A ler a taxa pública…',
+      rateFallback: 'Taxa indisponível neste momento.',
       howLabel: 'Simples',
       howTitle: 'Como funciona',
       howLead:
@@ -237,6 +240,9 @@
       whyKyc: 'Vérification d’identité en cours de mise en place. Bientôt.',
       whyQr: 'Paiements QR. EMIS et Multicaixa : bientôt.',
       whyAgents: 'Localisation en phase de test, avec un panneau propre.',
+      rateLabel: 'Taux public',
+      rateLoading: 'Lecture du taux public…',
+      rateFallback: 'Taux indisponible pour le moment.',
       howLabel: 'Simple',
       howTitle: 'Comment ça marche',
       howLead:
