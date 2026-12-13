@@ -17,14 +17,15 @@
       navSecurity: 'Segurança',
       navFaq: 'FAQ',
       navAppWeb: 'App web',
-      navDownload: 'Descarregar APK',
+      banner: 'Fase de teste fechado. Novos registos em breve.',
+      navDownload: 'Descarregar versão de teste',
       menu: 'Menu',
       badge: 'Fintech • Angola & República Democrática do Congo',
       heroTitle: 'Pagamentos transfronteiriços ',
       heroTitleAccent: 'sem barreiras.',
       heroLead:
         'A AfriPay liga Angola e a RDC. A verificação de identidade está em implementação. Depósitos com parceiros e pagamentos EMIS ou Multicaixa: em breve. A rede de agentes continua, com a localização em fase de teste.',
-      heroApk: 'Descarregar APK',
+      heroApk: 'Descarregar versão de teste',
       heroIos: 'iOS — link permanente',
       heroWeb: 'App web',
       labelApk: 'Android — link APK (copiar)',
@@ -32,7 +33,7 @@
       labelIos: 'iOS — app web (copiar)',
       copyIos: 'Copiar iOS',
       heroNote:
-        'Versão de teste 1.0.5+6 • Android: APK no Storage. iOS: link permanente (redirecciona quando TestFlight estiver activo). Não usar afripay.com — domínio de terceiros.',
+        'Versão de teste 1.0.5+6 • Android: APK no Storage. iOS: link permanente (redirecciona quando TestFlight estiver activo). Não usar afripay.com — domínio de terceiros. Só quem já tem conta pode iniciar sessão. Novos registos em breve.',
       whyTitle: 'Porquê a AfriPay?',
       whyUsd: 'Liquidação estável entre corredores',
       whyKyc: 'Verificação de identidade em implementação. Em breve.',
@@ -42,9 +43,9 @@
       howTitle: 'Como funciona',
       howLead:
         'Três passos para enviar ou receber dinheiro com confiança, do telemóvel ou num ponto de agente.',
-      how1Title: 'Crie a sua conta',
+      how1Title: 'Registos em breve',
       how1Body:
-        'Registe-se, escolha o seu mercado (Angola ou RDC) e complete a verificação de identidade com documento oficial.',
+        'Novos registos estão fechados. Só quem já tem conta pode iniciar sessão.',
       how2Title: 'Carregue ou envie',
       how2Body: 'Depósitos com parceiros de pagamento: em breve.',
       how3Title: 'Levante perto de si',
@@ -93,7 +94,7 @@
       bizLi1: 'Painel dedicado para agentes bancários',
       bizLi2: 'Transacções e saldo de tesouraria visíveis',
       bizLi3: 'Mais clientes através da geolocalização',
-      bizCta: 'Instalar app e registar como agente',
+      bizCta: 'Registos em breve',
       opsTitle: 'Operadoras',
       opsBody: 'Integrações com operadoras de mobile money em preparação.',
       secLabel: 'Confiança',
@@ -111,7 +112,7 @@
       faqTitle: 'Perguntas frequentes',
       faq1Q: 'A app está disponível na Play Store?',
       faq1A:
-        'Nesta fase disponibilizamos o APK Android para descarregar (não precisa de loja). Use «Descarregar APK» ou copie o link directo. A Play Store será anunciada mais tarde.',
+        'Nesta fase há uma versão de teste para Android, fora da loja. Só quem já tem conta pode iniciar sessão. Novos registos em breve.',
       faq2Q: 'Preciso de internet para usar?',
       faq2A:
         'Sim. A AfriPay é uma carteira digital online. Para encontrar agentes e sincronizar saldos é necessária ligação à Internet.',
@@ -126,7 +127,7 @@
       ctaTitle: 'Descarregar a app de teste',
       ctaLead:
         'Android: descarrega o APK ou copia o link. iOS: usa o link permanente (redirecciona para TestFlight quando disponível).',
-      ctaApk: 'Descarregar APK Android',
+      ctaApk: 'Descarregar versão de teste',
       ctaDirect: 'Link directo:',
       copy: 'Copiar',
       copied: 'Copiado!',
@@ -156,14 +157,15 @@
       navSecurity: 'Sécurité',
       navFaq: 'FAQ',
       navAppWeb: 'App web',
-      navDownload: 'Télécharger l’APK',
+      banner: 'Phase de test fermé. Nouvelles inscriptions bientôt.',
+      navDownload: 'Télécharger la version de test',
       menu: 'Menu',
       badge: 'Fintech • Angola & République démocratique du Congo',
       heroTitle: 'Paiements transfrontaliers ',
       heroTitleAccent: 'sans barrières.',
       heroLead:
         'AfriPay relie l’Angola et la RDC. La vérification d’identité est en cours de mise en place. Dépôts partenaires et paiements EMIS ou Multicaixa : bientôt. Le réseau d’agents continue, avec la localisation en phase de test.',
-      heroApk: 'Télécharger l’APK',
+      heroApk: 'Télécharger la version de test',
       heroIos: 'iOS — lien permanent',
       heroWeb: 'App web',
       labelApk: 'Android — lien APK (copier)',
@@ -171,7 +173,7 @@
       labelIos: 'iOS — app web (copier)',
       copyIos: 'Copier iOS',
       heroNote:
-        'Version de test 1.0.5+6 • Android : APK sur Storage. iOS : lien permanent (redirige quand TestFlight est actif). Ne pas utiliser afripay.com — domaine tiers.',
+        'Version de test 1.0.5+6 • Android : APK sur Storage. iOS : lien permanent (redirige quand TestFlight est actif). Ne pas utiliser afripay.com — domaine tiers. Seules les personnes qui ont déjà un compte peuvent se connecter. Nouvelles inscriptions bientôt.',
       whyTitle: 'Pourquoi AfriPay ?',
       whyUsd: 'Règlement stable entre corridors',
       whyKyc: 'Vérification d’identité en cours de mise en place. Bientôt.',
@@ -181,9 +183,9 @@
       howTitle: 'Comment ça marche',
       howLead:
         'Trois étapes pour envoyer ou recevoir de l’argent en toute confiance, depuis le téléphone ou chez un agent.',
-      how1Title: 'Créez votre compte',
+      how1Title: 'Inscriptions bientôt',
       how1Body:
-        'Inscrivez-vous, choisissez votre marché (Angola ou RDC) et complétez la vérification d’identité avec un document officiel.',
+        'Les nouvelles inscriptions sont fermées. Seules les personnes qui ont déjà un compte peuvent se connecter.',
       how2Title: 'Déposez ou envoyez',
       how2Body: 'Dépôts via des partenaires de paiement : bientôt.',
       how3Title: 'Retirez près de chez vous',
@@ -232,7 +234,7 @@
       bizLi1: 'Tableau de bord dédié aux agents bancaires',
       bizLi2: 'Transactions et solde de trésorerie visibles',
       bizLi3: 'Plus de clients grâce à la géolocalisation',
-      bizCta: 'Installer l’app et s’inscrire comme agent',
+      bizCta: 'Inscriptions bientôt',
       opsTitle: 'Opérateurs',
       opsBody: 'Intégrations avec les opérateurs de mobile money en préparation.',
       secLabel: 'Confiance',
@@ -250,7 +252,7 @@
       faqTitle: 'Questions fréquentes',
       faq1Q: 'L’app est-elle disponible sur le Play Store ?',
       faq1A:
-        'À ce stade nous proposons l’APK Android à télécharger (sans boutique). Utilisez « Télécharger l’APK » ou copiez le lien. Le Play Store sera annoncé plus tard.',
+        'À ce stade il y a une version de test Android, hors boutique. Seules les personnes qui ont déjà un compte peuvent se connecter. Nouvelles inscriptions bientôt.',
       faq2Q: 'Ai-je besoin d’Internet ?',
       faq2A:
         'Oui. AfriPay est un portefeuille numérique en ligne. Pour trouver des agents et synchroniser les soldes, une connexion Internet est nécessaire.',
@@ -265,7 +267,7 @@
       ctaTitle: 'Télécharger l’app de test',
       ctaLead:
         'Android : téléchargez l’APK ou copiez le lien. iOS : utilisez le lien permanent (redirige vers TestFlight quand disponible).',
-      ctaApk: 'Télécharger l’APK Android',
+      ctaApk: 'Télécharger la version de test',
       ctaDirect: 'Lien direct :',
       copy: 'Copier',
       copied: 'Copié !',
@@ -313,6 +315,7 @@
     });
 
     window.__afripayI18n = { lang, dict };
+    document.dispatchEvent(new CustomEvent('afripay:language'));
   }
 
   function setCountry(country, { persist = true } = {}) {
