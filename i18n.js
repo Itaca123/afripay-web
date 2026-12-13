@@ -26,14 +26,16 @@
       heroLead:
         'A AfriPay liga Angola e a RDC. A verificação de identidade está em implementação. Depósitos com parceiros e pagamentos EMIS ou Multicaixa: em breve. A rede de agentes continua, com a localização em fase de teste.',
       heroApk: 'Descarregar versão de teste',
-      heroIos: 'iOS — link permanente',
+      heroIos: 'Abrir no Safari (app web)',
       heroWeb: 'App web',
       labelApk: 'Android — link APK (copiar)',
       copyApk: 'Copiar APK',
-      labelIos: 'iOS — app web (copiar)',
-      copyIos: 'Copiar iOS',
-      heroNote:
-        'Versão de teste 1.0.5+6 • Android: APK no Storage. iOS: link permanente (redirecciona quando TestFlight estiver activo). Não usar afripay.com — domínio de terceiros. Só quem já tem conta pode iniciar sessão. Novos registos em breve.',
+      labelIos: 'Safari — app web (copiar)',
+      copyIos: 'Copiar link',
+      versionPrefix: 'Versão ',
+      versionFallback: 'versão de teste',
+      heroNoteRest:
+        'Só quem já tem conta pode iniciar sessão. Ainda não há aplicação nativa para iPhone. No iPhone, abra a app web no Safari.',
       whyTitle: 'Porquê a AfriPay?',
       whyUsd: 'Liquidação estável entre corredores',
       whyKyc: 'Verificação de identidade em implementação. Em breve.',
@@ -120,22 +122,31 @@
       faq3A: 'Verificação de identidade em implementação. Em breve.',
       faq4Q: 'Posso usar no iPhone?',
       faq4A:
-        'Sim. Use o link permanente iOS (o mesmo endereço redirecciona para TestFlight quando estiver activo). Enquanto isso, também pode usar a app web no Safari.',
+        'Ainda não há aplicação nativa para iPhone. Abra a app web no Safari. O TestFlight só será mostrado quando estiver activo.',
       faq5Q: 'Como contacto o suporte?',
       faq5A:
         'Envie email para suporte@afripay.com. Para parcerias comerciais: parceiros@afripay.com.',
-      ctaTitle: 'Descarregar a app de teste',
+      ctaTitle: 'Descarregar a versão de teste',
       ctaLead:
-        'Android: descarrega o APK ou copia o link. iOS: usa o link permanente (redirecciona para TestFlight quando disponível).',
+        'Só quem já tem conta pode iniciar sessão. Ainda não há aplicação nativa para iPhone: abra a app web no Safari.',
+      ctaOverlay:
+        'Se já tens a AfriPay instalada, não a desinstales. Instala o novo APK por cima.',
       ctaApk: 'Descarregar versão de teste',
       ctaDirect: 'Link directo:',
       copy: 'Copiar',
       copied: 'Copiado!',
-      ctaIos: 'iOS permanente:',
+      ctaIos: 'App web (Safari):',
       storePlay: 'Google Play — em breve',
       storeWeb: 'App web (Safari)',
       footerTag:
         'Tecnologia financeira para integração regional. Unimos redes e eliminamos fronteiras.',
+      downloadBack: 'Voltar ao site',
+      downloadTitle: 'Versão de teste',
+      downloadAccount: 'Só quem já tem conta pode iniciar sessão. Novos registos em breve.',
+      downloadNoIos:
+        'Ainda não há aplicação nativa para iPhone. No iPhone, abra a app web no Safari. O TestFlight só será mostrado quando estiver activo.',
+      footerApk: 'Descarregar versão de teste',
+      footerIos: 'Abrir no Safari (app web)',
       footerProduct: 'Produto',
       footerLegal: 'Legal & contacto',
       footerCopy: '© 2026 AfriPay. Todos os direitos reservados.',
@@ -166,14 +177,16 @@
       heroLead:
         'AfriPay relie l’Angola et la RDC. La vérification d’identité est en cours de mise en place. Dépôts partenaires et paiements EMIS ou Multicaixa : bientôt. Le réseau d’agents continue, avec la localisation en phase de test.',
       heroApk: 'Télécharger la version de test',
-      heroIos: 'iOS — lien permanent',
+      heroIos: 'Ouvrir dans Safari (app web)',
       heroWeb: 'App web',
       labelApk: 'Android — lien APK (copier)',
       copyApk: 'Copier APK',
-      labelIos: 'iOS — app web (copier)',
-      copyIos: 'Copier iOS',
-      heroNote:
-        'Version de test 1.0.5+6 • Android : APK sur Storage. iOS : lien permanent (redirige quand TestFlight est actif). Ne pas utiliser afripay.com — domaine tiers. Seules les personnes qui ont déjà un compte peuvent se connecter. Nouvelles inscriptions bientôt.',
+      labelIos: 'Safari — app web (copier)',
+      copyIos: 'Copier le lien',
+      versionPrefix: 'Version ',
+      versionFallback: 'version de test',
+      heroNoteRest:
+        'Seules les personnes qui ont déjà un compte peuvent se connecter. Il n’y a pas encore d’application native pour iPhone. Sur iPhone, ouvrez l’app web dans Safari.',
       whyTitle: 'Pourquoi AfriPay ?',
       whyUsd: 'Règlement stable entre corridors',
       whyKyc: 'Vérification d’identité en cours de mise en place. Bientôt.',
@@ -260,22 +273,32 @@
       faq3A: 'Vérification d’identité en cours de mise en place. Bientôt.',
       faq4Q: 'Puis-je l’utiliser sur iPhone ?',
       faq4A:
-        'Oui. Utilisez le lien permanent iOS (la même adresse redirige vers TestFlight quand il est actif). Vous pouvez aussi utiliser l’app web dans Safari.',
+        'Il n’y a pas encore d’application native pour iPhone. Ouvrez l’app web dans Safari. TestFlight ne sera affiché que lorsqu’il sera actif.',
       faq5Q: 'Comment contacter le support ?',
       faq5A:
         'Écrivez à suporte@afripay.com. Pour les partenariats : parceiros@afripay.com.',
-      ctaTitle: 'Télécharger l’app de test',
+      ctaTitle: 'Télécharger la version de test',
       ctaLead:
-        'Android : téléchargez l’APK ou copiez le lien. iOS : utilisez le lien permanent (redirige vers TestFlight quand disponible).',
+        'Seules les personnes qui ont déjà un compte peuvent se connecter. Il n’y a pas encore d’application native pour iPhone : ouvrez l’app web dans Safari.',
+      ctaOverlay:
+        'Si AfriPay est déjà installée, ne la désinstalle pas. Installe le nouvel APK par-dessus.',
       ctaApk: 'Télécharger la version de test',
       ctaDirect: 'Lien direct :',
       copy: 'Copier',
       copied: 'Copié !',
-      ctaIos: 'iOS permanent :',
+      ctaIos: 'App web (Safari) :',
       storePlay: 'Google Play — bientôt',
       storeWeb: 'App web (Safari)',
       footerTag:
         'Technologie financière pour l’intégration régionale. Nous unissons les réseaux et effaçons les frontières.',
+      downloadBack: 'Retour au site',
+      downloadTitle: 'Version de test',
+      downloadAccount:
+        'Seules les personnes qui ont déjà un compte peuvent se connecter. Nouvelles inscriptions bientôt.',
+      downloadNoIos:
+        'Il n’y a pas encore d’application native pour iPhone. Sur iPhone, ouvrez l’app web dans Safari. TestFlight ne sera affiché que lorsqu’il sera actif.',
+      footerApk: 'Télécharger la version de test',
+      footerIos: 'Ouvrir dans Safari (app web)',
       footerProduct: 'Produit',
       footerLegal: 'Légal & contact',
       footerCopy: '© 2026 AfriPay. Tous droits réservés.',

@@ -60,7 +60,7 @@
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="22" height="22" aria-hidden="true"><path d="M12 3v12m0 0l4-4m-4 4l-4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2"/></svg>
               <span data-i18n="heroApk">Descarregar versão de teste</span>
             </a>
-            <a href="https://itaca123.github.io/afripay-web/app/" class="btn btn-secondary btn-lg" data-i18n="heroIos">iOS — link permanente</a>
+            <a href="https://itaca123.github.io/afripay-web/app/" class="btn btn-secondary btn-lg" data-i18n="heroIos">Abrir no Safari (app web)</a>
             <a href="app/" class="btn btn-secondary btn-lg" data-i18n="heroWeb">App web</a>
           </div>
           <div class="download-copy-box" id="apkCopyBox">
@@ -69,13 +69,14 @@
               <input id="apkLinkInput" type="text" readonly value="https://swjaxhrxznnjcqyezgbx.supabase.co/storage/v1/object/public/app-releases/afripay.apk" />
               <button type="button" class="btn btn-secondary" id="copyApkLink" data-i18n="copyApk">Copiar APK</button>
             </div>
-            <label for="iosLinkInput" style="margin-top:0.75rem" data-i18n="labelIos">iOS — app web (copiar)</label>
+            <label for="iosLinkInput" style="margin-top:0.75rem" data-i18n="labelIos">Safari — app web (copiar)</label>
             <div class="download-copy-row">
               <input id="iosLinkInput" type="text" readonly value="https://itaca123.github.io/afripay-web/app/" />
-              <button type="button" class="btn btn-secondary" id="copyIosLink" data-i18n="copyIos">Copiar iOS</button>
+              <button type="button" class="btn btn-secondary" id="copyIosLink" data-i18n="copyIos">Copiar link</button>
             </div>
-            <p class="hero-note" style="margin-top:0.6rem" data-i18n="heroNote">
-              Versão de teste 1.0.5+6 • Android: APK no Storage. iOS: link permanente (redirecciona quando TestFlight estiver activo). Não usar afripay.com — domínio de terceiros. Só quem já tem conta pode iniciar sessão. Novos registos em breve.
+            <p class="hero-note" style="margin-top:0.6rem">
+              <span data-release-version data-i18n="versionFallback">versão de teste</span>.
+              <span data-i18n="heroNoteRest">Só quem já tem conta pode iniciar sessão. Ainda não há aplicação nativa para iPhone. No iPhone, abra a app web no Safari.</span>
             </p>
           </div>
         </div>
@@ -282,7 +283,7 @@
           </details>
           <details class="faq-item">
             <summary data-i18n="faq4Q">Posso usar no iPhone?</summary>
-            <p data-i18n="faq4A">Sim. Use o link permanente iOS (o mesmo endereço redirecciona para TestFlight quando estiver activo). Enquanto isso, também pode usar a app web no Safari.</p>
+            <p data-i18n="faq4A">Ainda não há aplicação nativa para iPhone. Abra a app web no Safari. O TestFlight só será mostrado quando estiver activo.</p>
           </details>
           <details class="faq-item">
             <summary data-i18n="faq5Q">Como contacto o suporte?</summary>
@@ -294,8 +295,10 @@
 
     <section class="cta-band" id="download">
       <div class="container">
-        <h2 data-i18n="ctaTitle">Descarregar a app de teste</h2>
-        <p data-i18n="ctaLead">Android: descarrega o APK ou copia o link. iOS: usa o link permanente (redirecciona para TestFlight quando disponível).</p>
+        <h2 data-i18n="ctaTitle">Descarregar a versão de teste</h2>
+        <p><span data-release-version data-i18n="versionFallback">versão de teste</span></p>
+        <p data-i18n="ctaLead">Só quem já tem conta pode iniciar sessão. Ainda não há aplicação nativa para iPhone: abra a app web no Safari.</p>
+        <p data-i18n="ctaOverlay">Se já tens a AfriPay instalada, não a desinstales. Instala o novo APK por cima.</p>
         <a href="https://swjaxhrxznnjcqyezgbx.supabase.co/storage/v1/object/public/app-releases/afripay.apk" class="btn btn-primary btn-lg btn-download" id="ctaDownload" download="AfriPay-teste.apk">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="22" height="22" aria-hidden="true"><path d="M12 3v12m0 0l4-4m-4 4l-4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2"/></svg>
           <span data-i18n="ctaApk">Descarregar versão de teste</span>
@@ -306,7 +309,7 @@
           · <button type="button" class="linkish" id="copyApkLinkCta" data-i18n="copy">Copiar</button>
         </p>
         <p class="cta-link-line">
-          <span data-i18n="ctaIos">iOS permanente:</span>
+          <span data-i18n="ctaIos">App web (Safari):</span>
           <a href="https://itaca123.github.io/afripay-web/app/" id="ctaIosHref">ios.html</a>
           · <button type="button" class="linkish" id="copyIosLinkCta" data-i18n="copy">Copiar</button>
           · <a href="app/" data-i18n="heroWeb">app web</a>
@@ -334,8 +337,8 @@
           <ul>
             <li><a href="#funcionalidades" data-i18n="navFeatures">Funcionalidades</a></li>
             <li><a href="#agentes" data-i18n="navAgents">Agentes</a></li>
-            <li><a href="https://swjaxhrxznnjcqyezgbx.supabase.co/storage/v1/object/public/app-releases/afripay.apk">Download APK</a></li>
-            <li><a href="https://itaca123.github.io/afripay-web/app/">Download iOS</a></li>
+            <li><a href="https://swjaxhrxznnjcqyezgbx.supabase.co/storage/v1/object/public/app-releases/afripay.apk" data-i18n="footerApk">Descarregar versão de teste</a></li>
+            <li><a href="https://itaca123.github.io/afripay-web/app/" data-i18n="footerIos">Abrir no Safari (app web)</a></li>
             <li><a href="app/" data-i18n="navAppWeb">App web</a></li>
           </ul>
         </div>
@@ -376,6 +379,7 @@
   </div>
 
   <script src="i18n.js"></script>
+  <script src="public-live.js"></script>
   <script>
     document.getElementById('menuToggle')?.addEventListener('click', () => {
       document.getElementById('navLinks')?.classList.toggle('open');
@@ -426,7 +430,7 @@
             } else if (key === 'copyApk') {
               btn.textContent = 'Copiar APK';
             } else if (key === 'copyIos') {
-              btn.textContent = 'Copiar iOS';
+              btn.textContent = 'Copiar link';
             } else {
               btn.textContent = 'Copiar';
             }
