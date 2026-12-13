@@ -3,12 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="AfriPay — pagamentos entre Angola e a RDC. Verificação de identidade em implementação. Rede de agentes com localização em fase de teste. Depósitos com parceiros, EMIS e Multicaixa: em breve.">
+  <meta name="description" content="AfriPay em teste fechado entre Angola e a RDC. Novos registos em breve. Só quem já tem conta pode iniciar sessão. https://itaca123.github.io/afripay-web/">
   <meta name="theme-color" content="#0A2540">
+  <link rel="canonical" href="https://itaca123.github.io/afripay-web/">
   <meta property="og:title" content="AfriPay — Pagamentos sem fronteiras">
-  <meta property="og:description" content="AfriPay entre Angola e a RDC. Verificação de identidade em implementação. Localização de agentes em fase de teste. Depósitos com parceiros, EMIS e Multicaixa: em breve.">
+  <meta property="og:description" content="AfriPay em teste fechado entre Angola e a RDC. Novos registos em breve. Só quem já tem conta pode iniciar sessão. https://itaca123.github.io/afripay-web/">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://afripay.com/">
+  <meta property="og:url" content="https://itaca123.github.io/afripay-web/">
   <title>AfriPay — Pagamentos Transfronteiriços | Angola &amp; RDC</title>
   <link rel="icon" type="image/png" href="assets/logo.png">
   <link rel="stylesheet" href="styles.css">
@@ -287,7 +288,7 @@
           </details>
           <details class="faq-item">
             <summary data-i18n="faq5Q">Como contacto o suporte?</summary>
-            <p data-i18n="faq5A">Envie email para suporte@afripay.com. Para parcerias comerciais: parceiros@afripay.com.</p>
+            <p data-i18n="faq5A">O email de contacto ainda não foi definido. Marcador provisório: {email}.</p>
           </details>
         </div>
       </div>
@@ -345,8 +346,8 @@
         <div>
           <h4 data-i18n="footerLegal">Legal &amp; contacto</h4>
           <ul>
-            <li><a href="mailto:suporte@afripay.com">suporte@afripay.com</a></li>
-            <li><a href="mailto:parceiros@afripay.com">parceiros@afripay.com</a></li>
+            <li><span data-i18n="footerEmailLabel">Contacto</span>: <span data-contact-email>EMAIL_DE_CONTACTO</span></li>
+            <li data-i18n="footerEmailHint">Email de contacto ainda por definir.</li>
             <li><a href="#faq" data-i18n="navFaq">FAQ</a></li>
           </ul>
         </div>
@@ -378,6 +379,7 @@
     </div>
   </div>
 
+  <script src="site-config.js"></script>
   <script src="i18n.js"></script>
   <script src="public-live.js"></script>
   <script>

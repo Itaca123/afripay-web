@@ -9,7 +9,7 @@
     pt: {
       docTitle: 'AfriPay — Pagamentos Transfronteiriços | Angola & RDC',
       metaDesc:
-        'AfriPay — pagamentos entre Angola e a RDC. Verificação de identidade em implementação. Rede de agentes com localização em fase de teste. Depósitos com parceiros, EMIS e Multicaixa: em breve.',
+        'AfriPay em teste fechado entre Angola e a RDC. Novos registos em breve. Só quem já tem conta pode iniciar sessão. https://itaca123.github.io/afripay-web/',
       navHow: 'Como funciona',
       navFeatures: 'Funcionalidades',
       navCorridors: 'Corredores',
@@ -124,8 +124,9 @@
       faq4A:
         'Ainda não há aplicação nativa para iPhone. Abra a app web no Safari. O TestFlight só será mostrado quando estiver activo.',
       faq5Q: 'Como contacto o suporte?',
-      faq5A:
-        'Envie email para suporte@afripay.com. Para parcerias comerciais: parceiros@afripay.com.',
+      faq5A: 'O email de contacto ainda não foi definido. Marcador provisório: {email}.',
+      footerEmailLabel: 'Contacto',
+      footerEmailHint: 'Email de contacto ainda por definir.',
       ctaTitle: 'Descarregar a versão de teste',
       ctaLead:
         'Só quem já tem conta pode iniciar sessão. Ainda não há aplicação nativa para iPhone: abra a app web no Safari.',
@@ -160,7 +161,7 @@
     fr: {
       docTitle: 'AfriPay — Paiements transfrontaliers | Angola & RDC',
       metaDesc:
-        'AfriPay — paiements entre l’Angola et la RDC. Vérification d’identité en cours de mise en place. Réseau d’agents avec localisation en phase de test. Dépôts partenaires, EMIS et Multicaixa : bientôt.',
+        'AfriPay en test fermé entre l’Angola et la RDC. Nouvelles inscriptions bientôt. Seules les personnes qui ont déjà un compte peuvent se connecter. https://itaca123.github.io/afripay-web/',
       navHow: 'Comment ça marche',
       navFeatures: 'Fonctionnalités',
       navCorridors: 'Corridors',
@@ -275,8 +276,9 @@
       faq4A:
         'Il n’y a pas encore d’application native pour iPhone. Ouvrez l’app web dans Safari. TestFlight ne sera affiché que lorsqu’il sera actif.',
       faq5Q: 'Comment contacter le support ?',
-      faq5A:
-        'Écrivez à suporte@afripay.com. Pour les partenariats : parceiros@afripay.com.',
+      faq5A: 'L’adresse de contact n’est pas encore définie. Marqueur provisoire : {email}.',
+      footerEmailLabel: 'Contact',
+      footerEmailHint: 'Adresse de contact encore à définir.',
       ctaTitle: 'Télécharger la version de test',
       ctaLead:
         'Seules les personnes qui ont déjà un compte peuvent se connecter. Il n’y a pas encore d’application native pour iPhone : ouvrez l’app web dans Safari.',
@@ -315,20 +317,49 @@
     return country === 'CD' ? 'fr' : 'pt';
   }
 
+  function siteConfig() {
+    const site = window.AFRIPAY_SITE || {};
+    return {
+      email: site.contactEmail || 'EMAIL_DE_CONTACTO',
+      siteUrl: site.siteUrl || 'https://itaca123.github.io/afripay-web/',
+    };
+  }
+
+  function fillTokens(value) {
+    const cfg = siteConfig();
+    return String(value).replaceAll('{email}', cfg.email).replaceAll('{siteUrl}', cfg.siteUrl);
+  }
+
   function applyLanguage(lang) {
     const dict = STRINGS[lang] || STRINGS.pt;
+    const cfg = siteConfig();
     document.documentElement.lang = lang;
     document.title = dict.docTitle;
     const meta = document.querySelector('meta[name="description"]');
-    if (meta) meta.setAttribute('content', dict.metaDesc);
+    if (meta && dict.metaDesc) meta.setAttribute('content', fillTokens(dict.metaDesc));
+    const canonical = document.querySelector('link[rel="canonical"]');
+    if (canonical) canonical.setAttribute('href', cfg.siteUrl);
+    const ogUrl = document.querySelector('meta[property="og:url"]');
+    if (ogUrl) ogUrl.setAttribute('content', cfg.siteUrl);
+    const ogDesc = document.querySelector('meta[property="og:description"]');
+    if (ogDesc && dict.metaDesc) ogDesc.setAttribute('content', fillTokens(dict.metaDesc));
 
     document.querySelectorAll('[data-i18n]').forEach((el) => {
       const key = el.getAttribute('data-i18n');
       if (!key || dict[key] == null) return;
+      const value = fillTokens(dict[key]);
       if (el.hasAttribute('data-i18n-html')) {
-        el.innerHTML = dict[key];
+        el.innerHTML = value;
       } else {
-        el.textContent = dict[key];
+        el.textContent = value;
+      }
+    });
+
+    document.querySelectorAll('[data-contact-email]').forEach((el) => {
+      el.textContent = cfg.email;
+      if (el.tagName === 'A') {
+        if (cfg.email.includes('@')) el.setAttribute('href', 'mailto:' + cfg.email);
+        else el.removeAttribute('href');
       }
     });
 
