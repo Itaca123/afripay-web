@@ -150,6 +150,50 @@
       footerIos: 'Abrir no Safari (app web)',
       footerProduct: 'Produto',
       footerLegal: 'Legal & contacto',
+      footerPrivacy: 'Política de privacidade',
+      footerTerms: 'Termos de utilização',
+      privacyDocTitle: 'Política de privacidade — AfriPay',
+      termsDocTitle: 'Termos de utilização — AfriPay',
+      legalDraft:
+        'Versão provisória do teste fechado. Um advogado tem de rever este texto antes do lançamento público.',
+      privacyTitle: 'Política de privacidade',
+      privacyHCollect: 'O que recolhemos',
+      privacyCollectName: 'Nome, para identificar a conta.',
+      privacyCollectPhone: 'Número de telefone, para iniciar sessão e associar a conta.',
+      privacyCollectDoc:
+        'Documento de identidade, para a verificação de identidade. Essa verificação está em implementação.',
+      privacyCollectLoc:
+        'Localização do agente, apenas enquanto o painel do agente está aberto, para o mostrar a clientes que estão a procurar. Esta função está em fase de teste.',
+      privacyHWhy: 'Porquê',
+      privacyWhy:
+        'Para reconhecer a conta de quem já está no teste fechado, para a verificação de identidade quando estiver activa, e para a localização do agente em fase de teste.',
+      privacyHKeep: 'Durante quanto tempo',
+      privacyKeep:
+        'Prazo de conservação: em breve. Será definido antes do lançamento público. Até lá, os dados do teste fechado permanecem até um pedido de eliminação.',
+      privacyHShare: 'Com quem partilhamos',
+      privacyShare:
+        'Não partilhamos estes dados com prestadores de verificação nem de pagamento enquanto essas integrações não estiverem activas. Quando a verificação e os pagamentos estiverem activos, os dados necessários serão partilhados com esses prestadores.',
+      privacyHDelete: 'Como pedir a eliminação',
+      privacyDelete:
+        'Para pedir a eliminação dos dados, escreva para {email}. Este valor ainda é um marcador: o email real ainda não foi indicado.',
+      termsTitle: 'Termos de utilização',
+      termsHUse: 'O que este teste é',
+      termsLi1:
+        'A AfriPay está em fase de teste fechado. Novos registos em breve. Só quem já tem conta pode iniciar sessão.',
+      termsLi2:
+        'Ainda não há aplicação nativa para iPhone. No iPhone, a utilização é a app web no Safari. O TestFlight só será indicado quando estiver activo.',
+      termsLi3: 'A verificação de identidade está em implementação. Em breve.',
+      termsLi4:
+        'Integrações com operadoras de mobile money estão em preparação. Depósitos com parceiros e pagamentos EMIS ou Multicaixa: em breve.',
+      termsLi5:
+        'A rede de agentes continua. A localização do agente está em fase de teste. Não prometemos ganhos nem comissões.',
+      termsLi6:
+        'Quando o site mostra uma taxa, é a taxa pública da plataforma. Se o serviço não responder, não mostramos um número inventado.',
+      termsLi7:
+        'O prazo de conservação dos dados e a lei aplicável serão definidos antes do lançamento público. Até lá: em breve.',
+      termsHContact: 'Contacto',
+      termsContact:
+        'Para perguntas ou para pedir a eliminação dos dados, use {email}. Este valor ainda é um marcador, porque o email real ainda não foi indicado.',
       footerCopy: '© 2026 AfriPay. Todos os direitos reservados.',
       footerMarkets: 'Angola · República Democrática do Congo',
       countryHint: 'Escolha o país',
@@ -303,6 +347,50 @@
       footerIos: 'Ouvrir dans Safari (app web)',
       footerProduct: 'Produit',
       footerLegal: 'Légal & contact',
+      footerPrivacy: 'Politique de confidentialité',
+      footerTerms: 'Conditions d’utilisation',
+      privacyDocTitle: 'Politique de confidentialité — AfriPay',
+      termsDocTitle: 'Conditions d’utilisation — AfriPay',
+      legalDraft:
+        'Version provisoire du test fermé. Un avocat doit relire ce texte avant le lancement public.',
+      privacyTitle: 'Politique de confidentialité',
+      privacyHCollect: 'Ce que nous recueillons',
+      privacyCollectName: 'Le nom, pour identifier le compte.',
+      privacyCollectPhone: 'Le numéro de téléphone, pour se connecter et associer le compte.',
+      privacyCollectDoc:
+        'Le document d’identité, pour la vérification d’identité. Cette vérification est en cours de mise en place.',
+      privacyCollectLoc:
+        'La localisation de l’agent, seulement pendant que le panneau de l’agent est ouvert, pour le montrer aux clients qui cherchent. Cette fonction est en phase de test.',
+      privacyHWhy: 'Pourquoi',
+      privacyWhy:
+        'Pour reconnaître le compte des personnes déjà dans le test fermé, pour la vérification d’identité quand elle sera active, et pour la localisation de l’agent en phase de test.',
+      privacyHKeep: 'Combien de temps',
+      privacyKeep:
+        'Durée de conservation : bientôt. Elle sera fixée avant le lancement public. D’ici là, les données du test fermé restent jusqu’à une demande d’effacement.',
+      privacyHShare: 'Avec qui nous partageons',
+      privacyShare:
+        'Nous ne partageons pas ces données avec des prestataires de vérification ou de paiement tant que ces intégrations ne sont pas actives. Quand la vérification et les paiements seront actifs, les données nécessaires seront partagées avec ces prestataires.',
+      privacyHDelete: 'Comment demander l’effacement',
+      privacyDelete:
+        'Pour demander l’effacement des données, écrivez à {email}. Cette valeur est encore un marqueur : l’adresse réelle n’a pas encore été indiquée.',
+      termsTitle: 'Conditions d’utilisation',
+      termsHUse: 'Ce qu’est ce test',
+      termsLi1:
+        'AfriPay est en phase de test fermé. Nouvelles inscriptions bientôt. Seules les personnes qui ont déjà un compte peuvent se connecter.',
+      termsLi2:
+        'Il n’y a pas encore d’application native pour iPhone. Sur iPhone, l’usage est l’app web dans Safari. TestFlight ne sera indiqué que lorsqu’il sera actif.',
+      termsLi3: 'La vérification d’identité est en cours de mise en place. Bientôt.',
+      termsLi4:
+        'Les intégrations avec les opérateurs de mobile money sont en préparation. Dépôts partenaires et paiements EMIS ou Multicaixa : bientôt.',
+      termsLi5:
+        'Le réseau d’agents continue. La localisation de l’agent est en phase de test. Nous ne promettons ni gains ni commissions.',
+      termsLi6:
+        'Quand le site affiche un taux, c’est le taux public de la plateforme. Si le service ne répond pas, nous n’affichons pas un nombre inventé.',
+      termsLi7:
+        'La durée de conservation des données et la loi applicable seront fixées avant le lancement public. D’ici là : bientôt.',
+      termsHContact: 'Contact',
+      termsContact:
+        'Pour une question ou pour demander l’effacement des données, utilisez {email}. Cette valeur est encore un marqueur, parce que l’adresse réelle n’a pas encore été indiquée.',
       footerCopy: '© 2026 AfriPay. Tous droits réservés.',
       footerMarkets: 'Angola · République démocratique du Congo',
       countryHint: 'Choisissez le pays',
@@ -334,15 +422,24 @@
     const dict = STRINGS[lang] || STRINGS.pt;
     const cfg = siteConfig();
     document.documentElement.lang = lang;
-    document.title = dict.docTitle;
-    const meta = document.querySelector('meta[name="description"]');
-    if (meta && dict.metaDesc) meta.setAttribute('content', fillTokens(dict.metaDesc));
-    const canonical = document.querySelector('link[rel="canonical"]');
-    if (canonical) canonical.setAttribute('href', cfg.siteUrl);
-    const ogUrl = document.querySelector('meta[property="og:url"]');
-    if (ogUrl) ogUrl.setAttribute('content', cfg.siteUrl);
-    const ogDesc = document.querySelector('meta[property="og:description"]');
-    if (ogDesc && dict.metaDesc) ogDesc.setAttribute('content', fillTokens(dict.metaDesc));
+    const titled = document.querySelector('[data-i18n-title]');
+    if (titled) {
+      const titleKey = titled.getAttribute('data-i18n-title');
+      document.title = titleKey && dict[titleKey] ? fillTokens(dict[titleKey]) : dict.docTitle;
+    } else {
+      document.title = dict.docTitle;
+    }
+    const isHome = !document.querySelector('[data-i18n-title]');
+    if (isHome) {
+      const meta = document.querySelector('meta[name="description"]');
+      if (meta && dict.metaDesc) meta.setAttribute('content', fillTokens(dict.metaDesc));
+      const canonical = document.querySelector('link[rel="canonical"]');
+      if (canonical) canonical.setAttribute('href', cfg.siteUrl);
+      const ogUrl = document.querySelector('meta[property="og:url"]');
+      if (ogUrl) ogUrl.setAttribute('content', cfg.siteUrl);
+      const ogDesc = document.querySelector('meta[property="og:description"]');
+      if (ogDesc && dict.metaDesc) ogDesc.setAttribute('content', fillTokens(dict.metaDesc));
+    }
 
     document.querySelectorAll('[data-i18n]').forEach((el) => {
       const key = el.getAttribute('data-i18n');

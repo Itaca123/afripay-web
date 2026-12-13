@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Política de privacidade provisória da AfriPay, teste fechado. https://itaca123.github.io/afripay-web/">
+  <meta name="theme-color" content="#0A2540">
+  <link rel="canonical" href="https://itaca123.github.io/afripay-web/politica-de-privacidade.html">
+  <meta property="og:url" content="https://itaca123.github.io/afripay-web/politica-de-privacidade.html">
+  <meta property="og:title" content="Política de privacidade — AfriPay">
+  <meta property="og:description" content="Versão provisória do teste fechado. Um advogado tem de rever este texto antes do lançamento público.">
+  <meta property="og:type" content="website">
+  <title data-i18n-title="privacyDocTitle">Política de privacidade — AfriPay</title>
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="top-stack" id="topStack">
+    <div class="test-banner" role="status">
+      <p data-i18n="banner">Fase de teste fechado. Novos registos em breve.</p>
+    </div>
+    <header class="site-header">
+      <div class="container nav-inner">
+        <a href="index.html" class="brand">
+          <img src="assets/logo.png" width="40" height="40" alt="AfriPay">
+          AfriPay
+        </a>
+        <a href="index.html" class="btn btn-secondary" data-i18n="downloadBack">Voltar ao site</a>
+      </div>
+    </header>
+  </div>
+  <div class="top-stack-spacer" id="topStackSpacer" aria-hidden="true"></div>
+  <main>
+    <section>
+      <div class="container legal">
+        <p class="legal-draft" data-i18n="legalDraft">Versão provisória do teste fechado. Um advogado tem de rever este texto antes do lançamento público.</p>
+        <h1 data-i18n="privacyTitle">Política de privacidade</h1>
+        <h2 data-i18n="privacyHCollect">O que recolhemos</h2>
+        <ul>
+          <li data-i18n="privacyCollectName">Nome, para identificar a conta.</li>
+          <li data-i18n="privacyCollectPhone">Número de telefone, para iniciar sessão e associar a conta.</li>
+          <li data-i18n="privacyCollectDoc">Documento de identidade, para a verificação de identidade. Essa verificação está em implementação.</li>
+          <li data-i18n="privacyCollectLoc">Localização do agente, apenas enquanto o painel do agente está aberto, para o mostrar a clientes que estão a procurar. Esta função está em fase de teste.</li>
+        </ul>
+        <h2 data-i18n="privacyHWhy">Porquê</h2>
+        <p data-i18n="privacyWhy">Para reconhecer a conta de quem já está no teste fechado, para a verificação de identidade quando estiver activa, e para a localização do agente em fase de teste.</p>
+        <h2 data-i18n="privacyHKeep">Durante quanto tempo</h2>
+        <p data-i18n="privacyKeep">Prazo de conservação: em breve. Será definido antes do lançamento público. Até lá, os dados do teste fechado permanecem até um pedido de eliminação.</p>
+        <h2 data-i18n="privacyHShare">Com quem partilhamos</h2>
+        <p data-i18n="privacyShare">Não partilhamos estes dados com prestadores de verificação nem de pagamento enquanto essas integrações não estiverem activas. Quando a verificação e os pagamentos estiverem activos, os dados necessários serão partilhados com esses prestadores.</p>
+        <h2 data-i18n="privacyHDelete">Como pedir a eliminação</h2>
+        <p data-i18n="privacyDelete">Para pedir a eliminação dos dados, escreva para {email}. Este valor ainda é um marcador: o email real ainda não foi indicado.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <a href="index.html">AfriPay</a>
+        <a href="termos-de-utilizacao.html" data-i18n="footerTerms">Termos de utilização</a>
+        <span data-contact-email>EMAIL_DE_CONTACTO</span>
+      </div>
+    </div>
+  </footer>
+  <div class="country-dock" role="group" aria-label="Country / language">
+    <span class="country-dock-label" data-i18n="countryHint">Escolha o país</span>
+    <div class="country-dock-buttons">
+      <button type="button" class="country-btn is-active" data-country="AO" aria-pressed="true">
+        <span class="country-flag" aria-hidden="true">🇦🇴</span>
+        <span class="country-meta">
+          <strong data-i18n="countryAo">Angola</strong>
+          <small data-i18n="countryLangAo">Português</small>
+        </span>
+      </button>
+      <button type="button" class="country-btn" data-country="CD" aria-pressed="false">
+        <span class="country-flag" aria-hidden="true">🇨🇩</span>
+        <span class="country-meta">
+          <strong data-i18n="countryCd">RD Congo</strong>
+          <small data-i18n="countryLangCd">Français</small>
+        </span>
+      </button>
+    </div>
+  </div>
+  <script src="site-config.js"></script>
+  <script src="i18n.js"></script>
+  <script>
+    function syncTopStack() {
+      var stack = document.getElementById('topStack');
+      var spacer = document.getElementById('topStackSpacer');
+      if (stack && spacer) spacer.style.height = stack.offsetHeight + 'px';
+    }
+    window.addEventListener('resize', syncTopStack);
+    document.addEventListener('afripay:language', syncTopStack);
+    syncTopStack();
+  </script>
+</body>
+</html>

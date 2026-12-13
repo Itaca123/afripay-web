@@ -676,6 +676,45 @@ section {
   color: var(--text);
 }
 
+.legal {
+  max-width: 42rem;
+}
+
+.legal h1 {
+  font-size: clamp(1.7rem, 4vw, 2.3rem);
+  line-height: 1.2;
+  margin-bottom: 8px;
+}
+
+.legal h2 {
+  font-size: 1.15rem;
+  margin: 1.5rem 0 0.45rem;
+}
+
+.legal p,
+.legal li {
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+
+.legal ul {
+  padding-left: 1.15rem;
+  margin: 0.35rem 0 0.6rem;
+}
+
+.legal li + li {
+  margin-top: 0.45rem;
+}
+
+.legal-draft {
+  background: rgba(234, 88, 12, 0.16);
+  border: 1px solid rgba(234, 88, 12, 0.5);
+  color: #fff;
+  padding: 12px 14px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
 .footer-bottom {
   padding-top: 24px;
   border-top: 1px solid var(--border);
