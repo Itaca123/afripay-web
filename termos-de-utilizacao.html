@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Termos de utilização provisórios da AfriPay, teste fechado. https://itaca123.github.io/afripay-web/">
+  <meta name="theme-color" content="#0A2540">
+  <link rel="canonical" href="https://itaca123.github.io/afripay-web/termos-de-utilizacao.html">
+  <meta property="og:url" content="https://itaca123.github.io/afripay-web/termos-de-utilizacao.html">
+  <meta property="og:title" content="Termos de utilização — AfriPay">
+  <meta property="og:description" content="Versão provisória do teste fechado. Um advogado tem de rever este texto antes do lançamento público.">
+  <meta property="og:type" content="website">
+  <title data-i18n-title="termsDocTitle">Termos de utilização — AfriPay</title>
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="top-stack" id="topStack">
+    <div class="test-banner" role="status">
+      <p data-i18n="banner">Fase de teste fechado. Novos registos em breve.</p>
+    </div>
+    <header class="site-header">
+      <div class="container nav-inner">
+        <a href="index.html" class="brand">
+          <img src="assets/logo.png" width="40" height="40" alt="AfriPay">
+          AfriPay
+        </a>
+        <a href="index.html" class="btn btn-secondary" data-i18n="downloadBack">Voltar ao site</a>
+      </div>
+    </header>
+  </div>
+  <div class="top-stack-spacer" id="topStackSpacer" aria-hidden="true"></div>
+  <main>
+    <section>
+      <div class="container legal">
+        <p class="legal-draft" data-i18n="legalDraft">Versão provisória do teste fechado. Um advogado tem de rever este texto antes do lançamento público.</p>
+        <h1 data-i18n="termsTitle">Termos de utilização</h1>
+        <h2 data-i18n="termsHUse">O que este teste é</h2>
+        <ul>
+          <li data-i18n="termsLi1">A AfriPay está em fase de teste fechado. Novos registos em breve. Só quem já tem conta pode iniciar sessão.</li>
+          <li data-i18n="termsLi2">Ainda não há aplicação nativa para iPhone. No iPhone, a utilização é a app web no Safari. O TestFlight só será indicado quando estiver activo.</li>
+          <li data-i18n="termsLi3">A verificação de identidade está em implementação. Em breve.</li>
+          <li data-i18n="termsLi4">Integrações com operadoras de mobile money estão em preparação. Depósitos com parceiros e pagamentos EMIS ou Multicaixa: em breve.</li>
+          <li data-i18n="termsLi5">A rede de agentes continua. A localização do agente está em fase de teste. Não prometemos ganhos nem comissões.</li>
+          <li data-i18n="termsLi6">Quando o site mostra uma taxa, é a taxa pública da plataforma. Se o serviço não responder, não mostramos um número inventado.</li>
+          <li data-i18n="termsLi7">O prazo de conservação dos dados e a lei aplicável serão definidos antes do lançamento público. Até lá: em breve.</li>
+        </ul>
+        <h2 data-i18n="termsHContact">Contacto</h2>
+        <p data-i18n="termsContact">Para perguntas ou para pedir a eliminação dos dados, use {email}. Este valor ainda é um marcador, porque o email real ainda não foi indicado.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <a href="index.html">AfriPay</a>
+        <a href="politica-de-privacidade.html" data-i18n="footerPrivacy">Política de privacidade</a>
+        <span data-contact-email>EMAIL_DE_CONTACTO</span>
+      </div>
+    </div>
+  </footer>
+  <div class="country-dock" role="group" aria-label="Country / language">
+    <span class="country-dock-label" data-i18n="countryHint">Escolha o país</span>
+    <div class="country-dock-buttons">
+      <button type="button" class="country-btn is-active" data-country="AO" aria-pressed="true">
+        <span class="country-flag" aria-hidden="true">🇦🇴</span>
+        <span class="country-meta">
+          <strong data-i18n="countryAo">Angola</strong>
+          <small data-i18n="countryLangAo">Português</small>
+        </span>
+      </button>
+      <button type="button" class="country-btn" data-country="CD" aria-pressed="false">
+        <span class="country-flag" aria-hidden="true">🇨🇩</span>
+        <span class="country-meta">
+          <strong data-i18n="countryCd">RD Congo</strong>
+          <small data-i18n="countryLangCd">Français</small>
+        </span>
+      </button>
+    </div>
+  </div>
+  <script src="site-config.js"></script>
+  <script src="i18n.js"></script>
+  <script>
+    function syncTopStack() {
+      var stack = document.getElementById('topStack');
+      var spacer = document.getElementById('topStackSpacer');
+      if (stack && spacer) spacer.style.height = stack.offsetHeight + 'px';
+    }
+    window.addEventListener('resize', syncTopStack);
+    document.addEventListener('afripay:language', syncTopStack);
+    syncTopStack();
+  </script>
+</body>
+</html>

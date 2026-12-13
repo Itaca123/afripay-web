@@ -68,12 +68,35 @@ img {
 }
 
 /* Nav */
-.site-header {
+.top-stack {
   position: fixed;
   inset: 0 0 auto;
   z-index: 100;
+}
+
+.test-banner {
+  background: var(--ap-accent);
+  color: #fff;
+  text-align: center;
+  padding: 10px 16px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  line-height: 1.35;
+}
+
+.test-banner p {
+  margin: 0 auto;
+  max-width: 40rem;
+}
+
+.top-stack-spacer {
+  height: calc(var(--nav-h) + 72px);
+}
+
+.site-header {
+  position: relative;
   height: var(--nav-h);
-  background: rgba(7, 26, 46, 0.88);
+  background: rgba(7, 26, 46, 0.96);
   border-bottom: 1px solid var(--border);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
@@ -187,11 +210,24 @@ img {
   background: var(--bg-elevated);
 }
 
-.download-copy-box label {
+.download-copy-box label,
+.download-copy-box > p:not(.hero-note) {
   display: block;
   font-size: 0.82rem;
   color: var(--muted, #94a3b8);
   margin-bottom: 0.4rem;
+}
+
+.copy-url {
+  margin: 0;
+  flex: 1 1 100%;
+  overflow-wrap: anywhere;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: #0b1220;
+  color: var(--text);
+  padding: 0.65rem 0.75rem;
+  font-size: 0.82rem;
 }
 
 .download-copy-row {
@@ -233,7 +269,7 @@ button.linkish {
 
 /* Hero */
 .hero {
-  padding: calc(var(--nav-h) + 56px) 0 80px;
+  padding: 56px 0 80px;
   position: relative;
   overflow: hidden;
 }
@@ -354,6 +390,13 @@ button.linkish {
 .stat span {
   font-size: 0.85rem;
   color: var(--muted);
+}
+
+.public-rate {
+  margin-top: 16px;
+  font-weight: 700;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
 }
 
 /* Sections */
@@ -623,7 +666,7 @@ section {
 /* Footer */
 .site-footer {
   border-top: 1px solid var(--border);
-  padding: 48px 0 32px;
+  padding: 48px 0 9rem;
   color: var(--dim);
   font-size: 0.9rem;
 }
@@ -651,6 +694,45 @@ section {
 
 .footer-grid a:hover {
   color: var(--text);
+}
+
+.legal {
+  max-width: 42rem;
+}
+
+.legal h1 {
+  font-size: clamp(1.7rem, 4vw, 2.3rem);
+  line-height: 1.2;
+  margin-bottom: 8px;
+}
+
+.legal h2 {
+  font-size: 1.15rem;
+  margin: 1.5rem 0 0.45rem;
+}
+
+.legal p,
+.legal li {
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+
+.legal ul {
+  padding-left: 1.15rem;
+  margin: 0.35rem 0 0.6rem;
+}
+
+.legal li + li {
+  margin-top: 0.45rem;
+}
+
+.legal-draft {
+  background: rgba(234, 88, 12, 0.16);
+  border: 1px solid rgba(234, 88, 12, 0.5);
+  color: #fff;
+  padding: 12px 14px;
+  border-radius: 12px;
+  margin-bottom: 20px;
 }
 
 .footer-bottom {
@@ -777,6 +859,75 @@ section {
 }
 
 @media (max-width: 520px) {
+  body {
+    padding-bottom: 10.5rem;
+  }
+
+  .site-header {
+    height: auto;
+    min-height: var(--nav-h);
+  }
+
+  .container {
+    width: min(100% - 24px, var(--max));
+  }
+
+  .nav-inner {
+    gap: 8px;
+    min-height: var(--nav-h);
+    padding: 8px 0;
+    flex-wrap: wrap;
+  }
+
+  .nav-cta {
+    flex: 1 1 100%;
+  }
+
+  .brand {
+    font-size: 1rem;
+    gap: 8px;
+    min-width: 0;
+  }
+
+  .nav-cta .btn {
+    width: 100%;
+    max-width: none;
+    padding: 10px 12px;
+    font-size: 0.92rem;
+    line-height: 1.25;
+    white-space: normal;
+    text-align: center;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-actions .btn,
+  .btn-lg {
+    width: 100%;
+    white-space: normal;
+    text-align: center;
+  }
+
+  .download-copy-row {
+    flex-direction: column;
+  }
+
+  .download-copy-row input {
+    min-width: 0;
+    width: 100%;
+  }
+
+  .stat strong {
+    font-size: 1.15rem;
+  }
+
+  .features {
+    grid-template-columns: 1fr;
+  }
+
   .country-dock {
     left: 12px;
     right: 12px;
