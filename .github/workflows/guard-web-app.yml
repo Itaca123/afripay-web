@@ -1,0 +1,19 @@
+# Não publica. O GitHub Pages deste repositório só actualiza a partir de main,
+# depois do merge. Este job falha se o bundle em app/ regressar o MVP fechado.
+name: Guard web app
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  guard:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verificar o bundle publicado
+        run: python3 scripts/guard_web_app.py app
