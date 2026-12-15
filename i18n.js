@@ -9,7 +9,7 @@
     pt: {
       docTitle: 'AfriPay — Pagamentos Transfronteiriços | Angola & RDC',
       metaDesc:
-        'AfriPay — pagamentos transfronteiriços entre Angola e a RDC. Mobile money, liquidação em USD, KYC Didit, rede de agentes e pagamentos QR.',
+        'AfriPay — pagamentos transfronteiriços entre Angola e a RDC. Mobile money, liquidação em USD, rede de agentes e pagamentos QR. Registo de contas novas em breve.',
       navHow: 'Como funciona',
       navFeatures: 'Funcionalidades',
       navCorridors: 'Corredores',
@@ -17,22 +17,23 @@
       navSecurity: 'Segurança',
       navFaq: 'FAQ',
       navAppWeb: 'App web',
-      navDownload: 'Descarregar APK',
+      navDownload: 'Baixar APK',
       menu: 'Menu',
       badge: 'Fintech • Angola & República Democrática do Congo',
       heroTitle: 'Pagamentos transfronteiriços ',
       heroTitleAccent: 'sem barreiras.',
       heroLead:
         'A AfriPay liga carteiras móveis e contas digitais entre Angola e a RDC. Liquidação estável em USD, verificação de identidade integrada e uma rede de agentes para depositar ou levantar dinheiro perto de si.',
-      heroApk: 'Descarregar APK',
-      heroIos: 'iOS — link permanente',
+      heroApk: 'Baixar APK',
+      heroIos: 'Usar na web',
       heroWeb: 'App web',
       labelApk: 'Android — link APK (copiar)',
       copyApk: 'Copiar APK',
       labelIos: 'iOS — app web (copiar)',
       copyIos: 'Copiar iOS',
+      versionLabel: 'Versão',
       heroNote:
-        'Versão de teste 1.0.5+6 • Android: APK no Storage. iOS: link permanente (redirecciona quando TestFlight estiver activo). Não usar afripay.com — domínio de terceiros.',
+        'A app web abre neste site. O APK é o ficheiro já publicado no Storage. No iPhone, use a app web no Safari. Não usar afripay.com — domínio de terceiros.',
       whyTitle: 'Porquê a AfriPay?',
       whyUsd: 'Liquidação estável entre corredores',
       whyKyc: 'Identidade verificada antes de operar',
@@ -42,12 +43,12 @@
       howTitle: 'Como funciona',
       howLead:
         'Três passos para enviar ou receber dinheiro com confiança, do telemóvel ou num ponto de agente.',
-      how1Title: 'Crie a sua conta',
+      how1Title: 'Registo em breve',
       how1Body:
-        'Registe-se, escolha o seu mercado (Angola ou RDC) e complete a verificação de identidade com documento oficial.',
+        'Contas novas ainda não se criam na app. Quem já tem conta inicia sessão. A verificação de identidade volta em breve.',
       how2Title: 'Carregue ou envie',
       how2Body:
-        'Deposite na carteira via parceiros de pagamento ou transfira para outro utilizador AfriPay no outro país.',
+        'O depósito por mobile money fica pendente e não credita o saldo. O depósito Multicaixa está fechado. Transferências entre contas existentes continuam.',
       how3Title: 'Levante perto de si',
       how3Body:
         'Encontre agentes no mapa, pague com QR AfriPay ou EMIS, e acompanhe tudo em tempo real na app.',
@@ -58,9 +59,9 @@
       feat1Title: 'Corredor Angola ↔ RDC',
       feat1Body:
         'Transferências locais e transfronteiriças com conversão via USD para reduzir risco cambial e acelerar a liquidação.',
-      feat2Title: 'KYC com Didit',
+      feat2Title: 'Verificação em pausa',
       feat2Body:
-        'Verificação automática de documentos. O estado da conta actualiza-se na app assim que a análise é concluída.',
+        'A verificação de identidade está temporariamente indisponível. A app não envia o documento para análise automática.',
       feat3Title: 'Rede de agentes',
       feat3Body:
         'Mapa e lista de agentes próximos com stock físico, para cash-in e cash-out onde não há banco à porta.',
@@ -95,10 +96,10 @@
       bizLi1: 'Painel dedicado para agentes bancários',
       bizLi2: 'Transacções e saldo de tesouraria visíveis',
       bizLi3: 'Mais clientes através da geolocalização',
-      bizCta: 'Instalar app e registar como agente',
+      bizCta: 'Registo em breve',
       opsTitle: 'Operadoras suportadas (em expansão)',
       opsBody:
-        'Unitel Money, M-Pesa, Multicaixa Express, Orange Money e parceiros EMIS — com arquitectura pronta para novos rails de pagamento.',
+        'Unitel Money, M-Pesa e Orange Money no que a app já mostra. Depósito Multicaixa em breve.',
       secLabel: 'Confiança',
       secTitle: 'Segurança e conformidade',
       secLead:
@@ -106,9 +107,9 @@
       sec1Title: 'Row Level Security (RLS)',
       sec1Body:
         'Cada utilizador acede apenas aos seus dados no Supabase. Saldos e movimentos não são visíveis entre contas.',
-      sec2Title: 'Verificação Didit',
+      sec2Title: 'Verificação em pausa',
       sec2Body:
-        'Documentos analisados por parceiro certificado; decisão final via webhook seguro para o perfil.',
+        'O envio de documentos para análise automática não está activo. A app avisa que a verificação volta em breve.',
       sec3Title: 'Screening de pagamentos QR',
       sec3Body:
         'Validação de parceiro EMIS e monitorização Didit antes de debitar a carteira em pagamentos QR.',
@@ -125,17 +126,17 @@
         'Sim. A AfriPay é uma carteira digital online. Para encontrar agentes e sincronizar saldos é necessária ligação à Internet.',
       faq3Q: 'Quanto tempo demora a verificação KYC?',
       faq3A:
-        'Após enviar o documento, a análise pode ser automática (Didit) ou manual no portal admin. Recebe a confirmação na app.',
+        'A verificação está temporariamente indisponível. Volta em breve. Nesta fase a app não envia o documento para análise automática.',
       faq4Q: 'Posso usar no iPhone?',
       faq4A:
-        'Sim. Use o link permanente iOS (o mesmo endereço redirecciona para TestFlight quando estiver activo). Enquanto isso, também pode usar a app web no Safari.',
+        'Sim. Abra «Usar na web»: é a app neste site, no Safari. Não há app nativa nem TestFlight nesta fase.',
       faq5Q: 'Como contacto o suporte?',
       faq5A:
         'Envie email para suporte@afripay.com. Para parcerias comerciais: parceiros@afripay.com.',
       ctaTitle: 'Descarregar a app de teste',
       ctaLead:
-        'Android: descarrega o APK ou copia o link. iOS: usa o link permanente (redirecciona para TestFlight quando disponível).',
-      ctaApk: 'Descarregar APK Android',
+        'Android: baixe o APK já publicado no Storage. iPhone: use a app web neste site, no Safari.',
+      ctaApk: 'Baixar APK',
       ctaDirect: 'Link directo:',
       copy: 'Copiar',
       copied: 'Copiado!',
@@ -157,7 +158,7 @@
     fr: {
       docTitle: 'AfriPay — Paiements transfrontaliers | Angola & RDC',
       metaDesc:
-        'AfriPay — paiements transfrontaliers entre l’Angola et la RDC. Mobile money, règlement en USD, KYC Didit, réseau d’agents et paiements QR.',
+        'AfriPay — paiements transfrontaliers entre l’Angola et la RDC. Mobile money, règlement en USD, réseau d’agents et paiements QR. Inscription de nouveaux comptes bientôt.',
       navHow: 'Comment ça marche',
       navFeatures: 'Fonctionnalités',
       navCorridors: 'Corridors',
@@ -173,14 +174,15 @@
       heroLead:
         'AfriPay relie les portefeuilles mobiles et comptes numériques entre l’Angola et la RDC. Règlement stable en USD, vérification d’identité intégrée et un réseau d’agents pour déposer ou retirer près de chez vous.',
       heroApk: 'Télécharger l’APK',
-      heroIos: 'iOS — lien permanent',
+      heroIos: 'Utiliser sur le web',
       heroWeb: 'App web',
       labelApk: 'Android — lien APK (copier)',
       copyApk: 'Copier APK',
       labelIos: 'iOS — app web (copier)',
       copyIos: 'Copier iOS',
+      versionLabel: 'Version',
       heroNote:
-        'Version de test 1.0.5+6 • Android : APK sur Storage. iOS : lien permanent (redirige quand TestFlight est actif). Ne pas utiliser afripay.com — domaine tiers.',
+        'L’app web s’ouvre sur ce site. L’APK est le fichier déjà publié sur Storage. Sur iPhone, utilisez l’app web dans Safari. Ne pas utiliser afripay.com — domaine tiers.',
       whyTitle: 'Pourquoi AfriPay ?',
       whyUsd: 'Règlement stable entre corridors',
       whyKyc: 'Identité vérifiée avant d’opérer',
@@ -190,12 +192,12 @@
       howTitle: 'Comment ça marche',
       howLead:
         'Trois étapes pour envoyer ou recevoir de l’argent en toute confiance, depuis le téléphone ou chez un agent.',
-      how1Title: 'Créez votre compte',
+      how1Title: 'Inscription bientôt',
       how1Body:
-        'Inscrivez-vous, choisissez votre marché (Angola ou RDC) et complétez la vérification d’identité avec un document officiel.',
+        'Les nouveaux comptes ne se créent pas encore dans l’app. Qui a déjà un compte se connecte. La vérification d’identité revient bientôt.',
       how2Title: 'Déposez ou envoyez',
       how2Body:
-        'Alimentez le portefeuille via des partenaires de paiement ou transférez vers un autre utilisateur AfriPay dans l’autre pays.',
+        'Le dépôt mobile money reste en attente et ne crédite pas le solde. Le dépôt Multicaixa est fermé. Les transferts entre comptes existants continuent.',
       how3Title: 'Retirez près de chez vous',
       how3Body:
         'Trouvez des agents sur la carte, payez avec QR AfriPay ou EMIS, et suivez tout en temps réel dans l’app.',
@@ -206,9 +208,9 @@
       feat1Title: 'Corridor Angola ↔ RDC',
       feat1Body:
         'Transferts locaux et transfrontaliers avec conversion via USD pour réduire le risque de change et accélérer le règlement.',
-      feat2Title: 'KYC avec Didit',
+      feat2Title: 'Vérification en pause',
       feat2Body:
-        'Vérification automatique des documents. Le statut du compte se met à jour dans l’app dès que l’analyse est terminée.',
+        'La vérification d’identité est temporairement indisponible. L’app n’envoie pas le document pour une analyse automatique.',
       feat3Title: 'Réseau d’agents',
       feat3Body:
         'Carte et liste d’agents proches avec stock physique, pour cash-in et cash-out là où il n’y a pas de banque à proximité.',
@@ -243,10 +245,10 @@
       bizLi1: 'Tableau de bord dédié aux agents bancaires',
       bizLi2: 'Transactions et solde de trésorerie visibles',
       bizLi3: 'Plus de clients grâce à la géolocalisation',
-      bizCta: 'Installer l’app et s’inscrire comme agent',
+      bizCta: 'Inscription bientôt',
       opsTitle: 'Opérateurs pris en charge (en expansion)',
       opsBody:
-        'Unitel Money, M-Pesa, Multicaixa Express, Orange Money et partenaires EMIS — architecture prête pour de nouveaux rails de paiement.',
+        'Unitel Money, M-Pesa et Orange Money, comme l’app les montre déjà. Dépôt Multicaixa bientôt.',
       secLabel: 'Confiance',
       secTitle: 'Sécurité et conformité',
       secLead:
@@ -254,9 +256,9 @@
       sec1Title: 'Row Level Security (RLS)',
       sec1Body:
         'Chaque utilisateur n’accède qu’à ses données dans Supabase. Soldes et mouvements ne sont pas visibles entre comptes.',
-      sec2Title: 'Vérification Didit',
+      sec2Title: 'Vérification en pause',
       sec2Body:
-        'Documents analysés par un partenaire certifié ; décision finale via webhook sécurisé vers le profil.',
+        'L’envoi de documents pour une analyse automatique n’est pas actif. L’app indique que la vérification revient bientôt.',
       sec3Title: 'Contrôle des paiements QR',
       sec3Body:
         'Validation partenaire EMIS et surveillance Didit avant de débiter le portefeuille sur les paiements QR.',
@@ -273,17 +275,17 @@
         'Oui. AfriPay est un portefeuille numérique en ligne. Pour trouver des agents et synchroniser les soldes, une connexion Internet est nécessaire.',
       faq3Q: 'Combien dure la vérification KYC ?',
       faq3A:
-        'Après l’envoi du document, l’analyse peut être automatique (Didit) ou manuelle dans le portail admin. Vous recevez la confirmation dans l’app.',
+        'La vérification est temporairement indisponible. Elle revient bientôt. À cette étape, l’app n’envoie pas le document pour une analyse automatique.',
       faq4Q: 'Puis-je l’utiliser sur iPhone ?',
       faq4A:
-        'Oui. Utilisez le lien permanent iOS (la même adresse redirige vers TestFlight quand il est actif). Vous pouvez aussi utiliser l’app web dans Safari.',
+        'Oui. Ouvrez « Utiliser sur le web » : c’est l’app sur ce site, dans Safari. Il n’y a pas d’app native ni de TestFlight à cette étape.',
       faq5Q: 'Comment contacter le support ?',
       faq5A:
         'Écrivez à suporte@afripay.com. Pour les partenariats : parceiros@afripay.com.',
       ctaTitle: 'Télécharger l’app de test',
       ctaLead:
-        'Android : téléchargez l’APK ou copiez le lien. iOS : utilisez le lien permanent (redirige vers TestFlight quand disponible).',
-      ctaApk: 'Télécharger l’APK Android',
+        'Android : téléchargez l’APK déjà publié sur Storage. iPhone : utilisez l’app web sur ce site, dans Safari.',
+      ctaApk: 'Télécharger l’APK',
       ctaDirect: 'Lien direct :',
       copy: 'Copier',
       copied: 'Copié !',

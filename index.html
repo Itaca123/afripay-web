@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="AfriPay — pagamentos transfronteiriços entre Angola e a RDC. Mobile money, liquidação em USD, KYC Didit, rede de agentes e pagamentos QR.">
+  <meta name="description" content="AfriPay — pagamentos transfronteiriços entre Angola e a RDC. Mobile money, liquidação em USD, rede de agentes e pagamentos QR. Registo de contas novas em breve.">
   <meta name="theme-color" content="#0A2540">
   <meta property="og:title" content="AfriPay — Pagamentos sem fronteiras">
   <meta property="og:description" content="Envie e receba dinheiro entre Angola e a RDC com segurança, KYC e agentes perto de si.">
@@ -34,7 +34,7 @@
         <a href="app/" class="btn btn-secondary" data-i18n="navAppWeb">App web</a>
         <a href="https://swjaxhrxznnjcqyezgbx.supabase.co/storage/v1/object/public/app-releases/afripay.apk" class="btn btn-primary btn-download" id="navDownload" download="AfriPay-teste.apk">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0l4-4m-4 4l-4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2"/></svg>
-          <span data-i18n="navDownload">Descarregar APK</span>
+          <span data-i18n="navDownload">Baixar APK</span>
         </a>
       </div>
     </div>
@@ -52,9 +52,9 @@
           <div class="hero-actions">
             <a href="https://swjaxhrxznnjcqyezgbx.supabase.co/storage/v1/object/public/app-releases/afripay.apk" class="btn btn-primary btn-lg btn-download" id="heroDownload" download="AfriPay-teste.apk">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="22" height="22" aria-hidden="true"><path d="M12 3v12m0 0l4-4m-4 4l-4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2"/></svg>
-              <span data-i18n="heroApk">Descarregar APK</span>
+              <span data-i18n="heroApk">Baixar APK</span>
             </a>
-            <a href="https://itaca123.github.io/afripay-web/app/" class="btn btn-secondary btn-lg" data-i18n="heroIos">iOS — link permanente</a>
+            <a href="https://itaca123.github.io/afripay-web/app/" class="btn btn-secondary btn-lg" data-i18n="heroIos">Usar na web</a>
             <a href="app/" class="btn btn-secondary btn-lg" data-i18n="heroWeb">App web</a>
           </div>
           <div class="download-copy-box" id="apkCopyBox">
@@ -68,8 +68,13 @@
               <input id="iosLinkInput" type="text" readonly value="https://itaca123.github.io/afripay-web/app/" />
               <button type="button" class="btn btn-secondary" id="copyIosLink" data-i18n="copyIos">Copiar iOS</button>
             </div>
-            <p class="hero-note" style="margin-top:0.6rem" data-i18n="heroNote">
-              Versão de teste 1.0.5+6 • Android: APK no Storage. iOS: link permanente (redirecciona quando TestFlight estiver activo). Não usar afripay.com — domínio de terceiros.
+            <p class="hero-note" style="margin-top:0.6rem">
+              <span data-i18n="versionLabel">Versão</span>
+              <strong id="publicAppVersion">1.0.5+6</strong>
+              · <span id="liveExchangeRate">A ler a taxa…</span>
+            </p>
+            <p class="hero-note" data-i18n="heroNote">
+              A app web abre neste site. O APK é o ficheiro já publicado no Storage. No iPhone, use a app web no Safari. Não usar afripay.com — domínio de terceiros.
             </p>
           </div>
         </div>
@@ -107,13 +112,13 @@
         <div class="steps">
           <article class="step">
             <div class="step-num">1</div>
-            <h3 data-i18n="how1Title">Crie a sua conta</h3>
-            <p data-i18n="how1Body">Registe-se, escolha o seu mercado (Angola ou RDC) e complete a verificação de identidade com documento oficial.</p>
+            <h3 data-i18n="how1Title">Registo em breve</h3>
+            <p data-i18n="how1Body">Contas novas ainda não se criam na app. Quem já tem conta inicia sessão. A verificação de identidade volta em breve.</p>
           </article>
           <article class="step">
             <div class="step-num">2</div>
             <h3 data-i18n="how2Title">Carregue ou envie</h3>
-            <p data-i18n="how2Body">Deposite na carteira via parceiros de pagamento ou transfira para outro utilizador AfriPay no outro país.</p>
+            <p data-i18n="how2Body">O depósito por mobile money fica pendente e não credita o saldo. O depósito Multicaixa está fechado. Transferências entre contas existentes continuam.</p>
           </article>
           <article class="step">
             <div class="step-num">3</div>
@@ -139,8 +144,8 @@
           </article>
           <article class="feature">
             <div class="feature-icon">🪪</div>
-            <h3 data-i18n="feat2Title">KYC com Didit</h3>
-            <p data-i18n="feat2Body">Verificação automática de documentos. O estado da conta actualiza-se na app assim que a análise é concluída.</p>
+            <h3 data-i18n="feat2Title">Verificação em pausa</h3>
+            <p data-i18n="feat2Body">A verificação de identidade está temporariamente indisponível. A app não envia o documento para análise automática.</p>
           </article>
           <article class="feature">
             <div class="feature-icon">📍</div>
@@ -210,13 +215,13 @@
             <li data-i18n="bizLi3">Mais clientes através da geolocalização</li>
           </ul>
           <p style="margin-top:20px">
-            <a href="https://swjaxhrxznnjcqyezgbx.supabase.co/storage/v1/object/public/app-releases/afripay.apk" class="btn btn-primary" data-i18n="bizCta">Instalar app e registar como agente</a>
+            <span class="btn btn-primary" style="cursor:default" data-i18n="bizCta">Registo em breve</span>
           </p>
         </div>
         <div class="hero-card">
           <h3 data-i18n="opsTitle">Operadoras suportadas (em expansão)</h3>
           <p style="color:var(--muted); font-size:0.95rem; margin-top:8px" data-i18n="opsBody">
-            Unitel Money, M-Pesa, Multicaixa Express, Orange Money e parceiros EMIS — com arquitectura pronta para novos rails de pagamento.
+            Unitel Money, M-Pesa e Orange Money no que a app já mostra. Depósito Multicaixa em breve.
           </p>
         </div>
       </div>
@@ -240,8 +245,8 @@
           <div class="security-item">
             <span aria-hidden="true">✅</span>
             <div>
-              <strong data-i18n="sec2Title">Verificação Didit</strong>
-              <p data-i18n="sec2Body">Documentos analisados por parceiro certificado; decisão final via webhook seguro para o perfil.</p>
+              <strong data-i18n="sec2Title">Verificação em pausa</strong>
+              <p data-i18n="sec2Body">O envio de documentos para análise automática não está activo. A app avisa que a verificação volta em breve.</p>
             </div>
           </div>
           <div class="security-item">
@@ -279,11 +284,11 @@
           </details>
           <details class="faq-item">
             <summary data-i18n="faq3Q">Quanto tempo demora a verificação KYC?</summary>
-            <p data-i18n="faq3A">Após enviar o documento, a análise pode ser automática (Didit) ou manual no portal admin. Recebe a confirmação na app.</p>
+            <p data-i18n="faq3A">A verificação está temporariamente indisponível. Volta em breve. Nesta fase a app não envia o documento para análise automática.</p>
           </details>
           <details class="faq-item">
             <summary data-i18n="faq4Q">Posso usar no iPhone?</summary>
-            <p data-i18n="faq4A">Sim. Use o link permanente iOS (o mesmo endereço redirecciona para TestFlight quando estiver activo). Enquanto isso, também pode usar a app web no Safari.</p>
+            <p data-i18n="faq4A">Sim. Abra «Usar na web»: é a app neste site, no Safari. Não há app nativa nem TestFlight nesta fase.</p>
           </details>
           <details class="faq-item">
             <summary data-i18n="faq5Q">Como contacto o suporte?</summary>
@@ -296,10 +301,10 @@
     <section class="cta-band" id="download">
       <div class="container">
         <h2 data-i18n="ctaTitle">Descarregar a app de teste</h2>
-        <p data-i18n="ctaLead">Android: descarrega o APK ou copia o link. iOS: usa o link permanente (redirecciona para TestFlight quando disponível).</p>
+        <p data-i18n="ctaLead">Android: baixe o APK já publicado no Storage. iPhone: use a app web neste site, no Safari.</p>
         <a href="https://swjaxhrxznnjcqyezgbx.supabase.co/storage/v1/object/public/app-releases/afripay.apk" class="btn btn-primary btn-lg btn-download" id="ctaDownload" download="AfriPay-teste.apk">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="22" height="22" aria-hidden="true"><path d="M12 3v12m0 0l4-4m-4 4l-4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2"/></svg>
-          <span data-i18n="ctaApk">Descarregar APK Android</span>
+          <span data-i18n="ctaApk">Baixar APK</span>
         </a>
         <p class="cta-link-line">
           <span data-i18n="ctaDirect">Link directo:</span>
@@ -336,7 +341,7 @@
             <li><a href="#funcionalidades" data-i18n="navFeatures">Funcionalidades</a></li>
             <li><a href="#agentes" data-i18n="navAgents">Agentes</a></li>
             <li><a href="https://swjaxhrxznnjcqyezgbx.supabase.co/storage/v1/object/public/app-releases/afripay.apk">Download APK</a></li>
-            <li><a href="https://itaca123.github.io/afripay-web/app/">Download iOS</a></li>
+            <li><a href="https://itaca123.github.io/afripay-web/app/">Usar na web</a></li>
             <li><a href="app/" data-i18n="navAppWeb">App web</a></li>
           </ul>
         </div>
@@ -452,6 +457,70 @@
         console.warn('iOS canónico indisponível:', r.status, iosAbsolute);
       }
     }).catch(() => {});
+
+    const supabaseUrl = new URL(apkAbsolute).origin;
+    let lastRate = null;
+
+    async function publishableKey() {
+      const res = await fetch('portaldoadministradorAfripay/assets/index-DlEdN64k.js');
+      if (!res.ok) throw new Error('bundle');
+      const text = await res.text();
+      const match = text.match(/eyJ[A-Za-z0-9_-]+\.[A-Za-z0-9_-]+\.[A-Za-z0-9_-]+/);
+      if (!match) throw new Error('key');
+      return match[0];
+    }
+
+    async function rpc(key, name) {
+      const res = await fetch(supabaseUrl + '/rest/v1/rpc/' + name, {
+        method: 'POST',
+        headers: {
+          apikey: key,
+          Authorization: 'Bearer ' + key,
+          'Content-Type': 'application/json',
+        },
+        body: '{}',
+      });
+      if (!res.ok) throw new Error(String(res.status));
+      return res.json();
+    }
+
+    function showRate(data) {
+      const node = document.getElementById('liveExchangeRate');
+      if (!node) return;
+      const fr = document.documentElement.lang === 'fr';
+      if (!data || data.ok !== true) {
+        node.textContent = fr ? 'Taux indisponible' : 'Taxa indisponível';
+        return;
+      }
+      const aoa = data.display && data.display.usd_aoa;
+      const cdf = data.display && data.display.usd_cdf;
+      node.textContent = [aoa, cdf].filter(Boolean).join(' · ') || (fr ? 'Taux indisponible' : 'Taxa indisponível');
+    }
+
+    async function refreshPublicData() {
+      try {
+        const key = await publishableKey();
+        const [rate, release] = await Promise.all([
+          rpc(key, 'get_public_exchange_rate'),
+          rpc(key, 'get_app_release_config'),
+        ]);
+        lastRate = rate;
+        showRate(rate);
+        if (release && release.ok === true && release.latest_version) {
+          const version = document.getElementById('publicAppVersion');
+          if (version) version.textContent = release.latest_version;
+        }
+      } catch (err) {
+        lastRate = null;
+        showRate(null);
+      }
+    }
+
+    document.querySelectorAll('.country-dock [data-country]').forEach((btn) => {
+      btn.addEventListener('click', () => showRate(lastRate));
+    });
+    refreshPublicData();
+    setInterval(refreshPublicData, 30000);
   </script>
 </body>
 </html>
