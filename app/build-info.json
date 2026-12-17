@@ -1,9 +1,9 @@
 {
   "source_repo": "Itaca123/katchchokwe",
   "source_branch": "cursor/agent-id-login-55a7",
-  "source_commit": "6b4923dae293252534a66893c200b39861e5c79d",
-  "version": "1.0.5+6",
-  "build_number": "202612160936",
+  "source_commit": "bf1fb386dce14c05c321d50de06aa10b225cbd40",
+  "version": "1.0.5+7",
+  "build_number": "202612180041",
   "base_href": "/afripay-web/app/",
-  "built_at_luanda": "2026-12-16T09:36+01:00"
+  "built_at_luanda": "2026-12-18T00:41+01:00"
 }
