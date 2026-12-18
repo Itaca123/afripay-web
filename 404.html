@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="pt">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Página não encontrada</title>
+  </head>
+  <body>
+    <p id="missing">Página não encontrada.</p>
+    <script>
+      (function () {
+        var prefix = "/afripay-web/portaldoadministradorAfripay/";
+        var allowed = { login: true, agents: true, market: true, ops: true };
+        var path = location.pathname;
+        if (path.length > 1 && path.charAt(path.length - 1) === "/") {
+          path = path.slice(0, -1);
+        }
+        if (path.indexOf(prefix) !== 0) return;
+        var rest = path.slice(prefix.length);
+        if (!allowed[rest]) return;
+
+        var missing = document.getElementById("missing");
+        if (missing) missing.remove();
+
+        fetch(prefix + "index.html", { credentials: "same-origin" })
+          .then(function (res) {
+            if (!res.ok) throw new Error("index");
+            return res.text();
+          })
+          .then(function (html) {
+            var parsed = new DOMParser().parseFromString(html, "text/html");
+            var title = parsed.querySelector("title");
+            if (title && title.textContent) document.title = title.textContent;
+            parsed
+              .querySelectorAll('link[rel="icon"], link[rel="stylesheet"]')
+              .forEach(function (node) {
+                document.head.appendChild(node.cloneNode(true));
+              });
+            var root = document.createElement("div");
+            root.id = "root";
+            document.body.appendChild(root);
+            parsed.querySelectorAll("script[src]").forEach(function (node) {
+              var script = document.createElement("script");
+              var type = node.getAttribute("type");
+              if (type) script.type = type;
+              if (node.hasAttribute("crossorigin")) {
+                script.crossOrigin = node.getAttribute("crossorigin") || "anonymous";
+              }
+              script.src = node.getAttribute("src");
+              document.body.appendChild(script);
+            });
+          })
+          .catch(function () {
+            var note = document.createElement("p");
+            note.id = "missing";
+            note.textContent = "Página não encontrada.";
+            document.body.appendChild(note);
+          });
+      })();
+    </script>
+  </body>
+</html>
