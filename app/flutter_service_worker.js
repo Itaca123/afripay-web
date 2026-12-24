@@ -1,4 +1,3 @@
-// afripay-build: 202612180041 source: bf1fb386dce14c05c321d50de06aa10b225cbd40 version: 1.0.5+7
 'use strict';
 
 self.addEventListener('install', () => {

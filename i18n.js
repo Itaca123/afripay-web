@@ -25,12 +25,12 @@
       heroLead:
         'A AfriPay liga carteiras móveis e contas digitais entre Angola e a RDC. Liquidação estável em USD, verificação de identidade integrada e uma rede de agentes para depositar ou levantar dinheiro perto de si.',
       heroApk: 'Baixar APK',
-      heroIos: 'Usar na web',
+      heroIos: 'iOS · versão Web',
       heroWeb: 'App web',
       labelApk: 'Android — link APK (copiar)',
       copyApk: 'Copiar APK',
-      labelIos: 'iOS — app web (copiar)',
-      copyIos: 'Copiar iOS',
+      labelIos: 'iOS · versão Web (copiar)',
+      copyIos: 'Copiar link Web',
       versionLabel: 'Versão',
       heroNote:
         'A app web abre neste site. O APK é o ficheiro já publicado no Storage. No iPhone, use a app web no Safari. Não usar afripay.com — domínio de terceiros.',
@@ -129,7 +129,7 @@
         'A verificação está temporariamente indisponível. Volta em breve. Nesta fase a app não envia o documento para análise automática.',
       faq4Q: 'Posso usar no iPhone?',
       faq4A:
-        'Sim. Abra «Usar na web»: é a app neste site, no Safari. Não há app nativa nem TestFlight nesta fase.',
+        'Sim. Abra «iOS · versão Web»: é a app neste site, no Safari. Não há app nativa nem TestFlight nesta fase.',
       faq5Q: 'Como contacto o suporte?',
       faq5A:
         'Envie email para suporte@afripay.com. Para parcerias comerciais: parceiros@afripay.com.',
@@ -140,7 +140,7 @@
       ctaDirect: 'Link directo:',
       copy: 'Copiar',
       copied: 'Copiado!',
-      ctaIos: 'iOS permanente:',
+      ctaIos: 'iOS · versão Web:',
       storePlay: 'Google Play — em breve',
       storeWeb: 'App web (Safari)',
       footerTag:
@@ -174,12 +174,12 @@
       heroLead:
         'AfriPay relie les portefeuilles mobiles et comptes numériques entre l’Angola et la RDC. Règlement stable en USD, vérification d’identité intégrée et un réseau d’agents pour déposer ou retirer près de chez vous.',
       heroApk: 'Télécharger l’APK',
-      heroIos: 'Utiliser sur le web',
+      heroIos: 'iOS · version Web',
       heroWeb: 'App web',
       labelApk: 'Android — lien APK (copier)',
       copyApk: 'Copier APK',
-      labelIos: 'iOS — app web (copier)',
-      copyIos: 'Copier iOS',
+      labelIos: 'iOS · version Web (copier)',
+      copyIos: 'Copier le lien Web',
       versionLabel: 'Version',
       heroNote:
         'L’app web s’ouvre sur ce site. L’APK est le fichier déjà publié sur Storage. Sur iPhone, utilisez l’app web dans Safari. Ne pas utiliser afripay.com — domaine tiers.',
@@ -278,7 +278,7 @@
         'La vérification est temporairement indisponible. Elle revient bientôt. À cette étape, l’app n’envoie pas le document pour une analyse automatique.',
       faq4Q: 'Puis-je l’utiliser sur iPhone ?',
       faq4A:
-        'Oui. Ouvrez « Utiliser sur le web » : c’est l’app sur ce site, dans Safari. Il n’y a pas d’app native ni de TestFlight à cette étape.',
+        'Oui. Ouvrez « iOS · version Web » : c’est l’app sur ce site, dans Safari. Il n’y a pas d’app native ni de TestFlight à cette étape.',
       faq5Q: 'Comment contacter le support ?',
       faq5A:
         'Écrivez à suporte@afripay.com. Pour les partenariats : parceiros@afripay.com.',
@@ -289,7 +289,7 @@
       ctaDirect: 'Lien direct :',
       copy: 'Copier',
       copied: 'Copié !',
-      ctaIos: 'iOS permanent :',
+      ctaIos: 'iOS · version Web :',
       storePlay: 'Google Play — bientôt',
       storeWeb: 'App web (Safari)',
       footerTag:

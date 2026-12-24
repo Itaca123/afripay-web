@@ -1,9 +1,15 @@
 {
-  "source_repo": "Itaca123/katchchokwe",
-  "source_branch": "cursor/agent-id-login-55a7",
-  "source_commit": "bf1fb386dce14c05c321d50de06aa10b225cbd40",
-  "version": "1.0.5+7",
-  "build_number": "202612180041",
+  "version": "1.0.8+2008",
+  "source_commit": "a511fe820df4539d94f08e10e066b1fa9042e363",
+  "source_base_commit": "f049e7bb9d98e676ae0a9f0e1c0a181dd4c84cd4",
   "base_href": "/afripay-web/app/",
-  "built_at_luanda": "2026-12-18T00:41+01:00"
+  "main_dart_js_sha256": "10cbddb8db823638b68a62d2f21153583288dcd71c110a688916934ed9bc29a0",
+  "built_at_luanda": "2026-12-22T23:46:11+01:00",
+  "toolchain": "Flutter 3.41.9 / Dart 3.11.5",
+  "overlay": [
+    "Omit dotenv and test fixture asset declarations",
+    "Initialize only the previously published browser URL and anon key in memory",
+    "Bundle unmodified licensed public Jakarta Sans fonts",
+    "Omit debug metadata and unserved or inline source map references"
+  ]
 }
