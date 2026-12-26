@@ -1,15 +1,19 @@
 {
   "version": "1.0.8+2008",
-  "source_commit": "a511fe820df4539d94f08e10e066b1fa9042e363",
+  "source_commit": "14da9fb7f3c5fa83c925f9b18ef2ae974ec58084",
   "source_base_commit": "f049e7bb9d98e676ae0a9f0e1c0a181dd4c84cd4",
   "base_href": "/afripay-web/app/",
-  "main_dart_js_sha256": "10cbddb8db823638b68a62d2f21153583288dcd71c110a688916934ed9bc29a0",
-  "built_at_luanda": "2026-12-22T23:46:11+01:00",
+  "main_dart_js_sha256": "89b691944fdd56740d6771a0fa22efcef850a4fd62799510e08c2c2957ca5dae",
+  "built_at_luanda": "2026-12-27T00:35:20+01:00",
   "toolchain": "Flutter 3.41.9 / Dart 3.11.5",
   "overlay": [
     "Omit dotenv and test fixture asset declarations",
     "Initialize only the previously published browser URL and anon key in memory",
     "Bundle unmodified licensed public Jakarta Sans fonts",
     "Omit debug metadata and unserved or inline source map references"
-  ]
+  ],
+  "previous_source_commit": "a511fe820df4539d94f08e10e066b1fa9042e363",
+  "source_patch_sha256": "dac7da10678ac2b78391d987fc3432609921b507cd4bf145bf1ffa138b2da66b",
+  "previous_pages_commit": "a40b26e8a1451c7383d5f8673f8d7c9900dd09d5",
+  "change_scope": "QR-only: remove the duplicate Pay by QR controls from Envios and Pagamentos; keep Início and the QR hub."
 }
